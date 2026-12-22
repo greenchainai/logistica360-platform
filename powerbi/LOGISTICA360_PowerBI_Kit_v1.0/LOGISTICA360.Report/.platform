@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "LOGISTICA360"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9a1d707e-3c73-4069-ab3d-67f722ca3a1f"
+  }
+}

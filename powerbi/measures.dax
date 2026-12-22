@@ -1,0 +1,14 @@
+-- Cada expresión se crea como una medida independiente en el modelo semántico.
+-- Renombra las tablas al conectarlas si el conector conserva el prefijo del esquema.
+Importe de pedidos = SUM(fact_order_line[line_amount])
+
+Pedidos = DISTINCTCOUNT(fact_order_line[order_id])
+
+Entregadas =
+COUNTROWS(FILTER(fact_shipment, NOT ISBLANK(fact_shipment[actual_delivery_at])))
+
+Entregadas a tiempo =
+COUNTROWS(FILTER(fact_shipment,
+ NOT ISBLANK(fact_shipment[actual_delivery_at]) && fact_shipment[is_late] = 0))
+
+Porcentaje a tiempo = DIVIDE([Entregadas a tiempo], [Entregadas])

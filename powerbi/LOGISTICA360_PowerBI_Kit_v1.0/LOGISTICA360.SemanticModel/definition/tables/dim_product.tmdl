@@ -1,0 +1,31 @@
+table dim_product
+	lineageTag: f85ce4fe-cafe-52f3-892d-31eeaad3c626
+
+	column product_code
+		dataType: string
+		isKey
+		lineageTag: ba0ba7bc-7912-52a8-a45d-90b08821fdcc
+		summarizeBy: none
+		sourceColumn: product_code
+
+	column product_description
+		dataType: string
+		lineageTag: 998c1ad3-adb6-5119-9dba-f05815fffe80
+		summarizeBy: none
+		sourceColumn: product_description
+
+	column product_category
+		dataType: string
+		lineageTag: f9510482-7229-5e9e-b403-b8b05883131c
+		summarizeBy: none
+		sourceColumn: product_category
+
+	partition dim_product = m
+		mode: import
+		source =
+				fxReadCsv("dim_product.csv", {
+				 {"product_code", type text},
+				 {"product_description", type text},
+				 {"product_category", type text}
+				})
+

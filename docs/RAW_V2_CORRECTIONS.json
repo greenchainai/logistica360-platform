@@ -1,0 +1,2421 @@
+{
+  "note": "Correcci\u00f3n de datos ficticios seg\u00fan regla expl\u00edcita del simulador; nunca inferir salidas reales de este modo.",
+  "rows_corrected": 483,
+  "fixes": [
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012278",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012279",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012280",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012281",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012282",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012283",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012284",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012286",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012287",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012288",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012290",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012291",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012293",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012294",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012296",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012297",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012300",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012302",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012303",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012304",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012305",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012306",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012308",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012311",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012312",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012313",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012314",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012315",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012316",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012318",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012319",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012321",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012322",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012323",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012325",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012326",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012327",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012328",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012329",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012330",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012333",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012335",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012336",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012337",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012340",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012343",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012344",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012345",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012346",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012348",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012349",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012350",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012351",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012352",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012353",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012354",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012355",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012356",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012357",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012358",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012359",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012361",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012362",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012365",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012366",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012367",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012371",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012372",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012374",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012377",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012378",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012379",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012380",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012382",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012383",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012385",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012386",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012387",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012389",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012390",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012391",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012393",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012394",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012511",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012512",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012513",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012514",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012516",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012517",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012519",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012530",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012531",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012532",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012533",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012543",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012552",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012554",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012555",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012557",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012558",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012560",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012561",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012562",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012563",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012564",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012568",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012570",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012572",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012574",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012575",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012580",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012582",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012587",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012590",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012593",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012597",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012601",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012605",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012606",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012607",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012610",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012611",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012612",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012620",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012621",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012625",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012627",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012630",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-20/export_001/shipments.csv",
+      "shipment_id": "SHP-0012631",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012039",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012040",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012041",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012045",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012046",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012055",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012057",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012062",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012063",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012065",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012081",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012086",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012087",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012088",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012089",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012090",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012091",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012096",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012099",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012105",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012106",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012110",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012115",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012124",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012125",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012126",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012127",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012135",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012136",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012137",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012145",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012147",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012149",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012152",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012153",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012157",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-16/export_001/shipments.csv",
+      "shipment_id": "SHP-0012158",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0000081",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0001671",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0003131",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0003214",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0003740",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0004499",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0006816",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0006830",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0007326",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0007438",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0007632",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0008403",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0008404",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0008899",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/shipments.csv",
+      "shipment_id": "SHP-0011503",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012037",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012038",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012042",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012043",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012044",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012047",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012048",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012049",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012050",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012051",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012052",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012053",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012054",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012056",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012058",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012059",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012060",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012061",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012064",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012066",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012067",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012068",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012069",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012070",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012071",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012072",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012073",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012074",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012075",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012076",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012077",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012078",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012079",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012080",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012082",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012083",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012084",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012085",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012092",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012093",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012094",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012095",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012097",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012098",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012100",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012101",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012102",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012103",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012104",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012107",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012108",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012109",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012111",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012112",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012113",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012114",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012116",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012117",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012118",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012119",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012120",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012121",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012122",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012123",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012128",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012129",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012130",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012131",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012132",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012133",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012134",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012138",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012139",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012140",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012141",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012142",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012143",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012144",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012146",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012148",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012150",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012151",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012154",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012155",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012156",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012159",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012160",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012161",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012285",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012289",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012292",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012295",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012298",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012299",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012301",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012307",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012309",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012310",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012317",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012320",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012324",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012331",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012332",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012334",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012338",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012339",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012341",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012342",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012347",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012360",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012363",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012364",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012368",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012369",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012370",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012373",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012375",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012376",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012381",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012384",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012388",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-18/export_001/shipments.csv",
+      "shipment_id": "SHP-0012392",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0000024",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0000140",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0001864",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0003741",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0004325",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0004511",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0004610",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0004899",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0005368",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0005531",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0005558",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0005559",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0005794",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0006040",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0006334",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0007631",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0008454",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0008841",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0008842",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0010985",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0011514",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012162",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012164",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012165",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012171",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012173",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012174",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012175",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012180",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012183",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012189",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012190",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012192",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012196",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012197",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012198",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012200",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012203",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012205",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012207",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012216",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012219",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012221",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012223",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012226",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012228",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012230",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012232",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012233",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012235",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012244",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012245",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012246",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012247",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012255",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012257",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012260",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012261",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012263",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012269",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012270",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012271",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012272",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-17/export_001/shipments.csv",
+      "shipment_id": "SHP-0012274",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012163",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012166",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012167",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012168",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012169",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012170",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012172",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012176",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012177",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012178",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012179",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012181",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012182",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012184",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012185",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012186",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012187",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012188",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012191",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012193",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012194",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012195",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012199",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012201",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012202",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012204",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012206",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012208",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012209",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012210",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012211",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012212",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012213",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012214",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012215",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012217",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012218",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012220",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012222",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012224",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012225",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012227",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012229",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012231",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012234",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012236",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012237",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012238",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012239",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012240",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012241",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012242",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012243",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012248",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012249",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012250",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012251",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012252",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012253",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012254",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012256",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012258",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012259",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012262",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012264",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012265",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012266",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012267",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012268",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012273",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012275",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012276",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012277",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012395",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012399",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012400",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012401",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012403",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012409",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012410",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012412",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012413",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012419",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012420",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012421",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012425",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012437",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012439",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012440",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012441",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012443",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012448",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012450",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012452",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012456",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012466",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012467",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012471",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012473",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012474",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012476",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012477",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012479",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012481",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012483",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012487",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012491",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012494",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012495",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012496",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012497",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012499",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012504",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012506",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012509",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    },
+    {
+      "file": "data/raw/daily/2026-10-19/export_001/shipments.csv",
+      "shipment_id": "SHP-0012510",
+      "correction": "dispatch_at = created_at + 1 day (simulator rule)"
+    }
+  ]
+}

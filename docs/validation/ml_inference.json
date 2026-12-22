@@ -1,0 +1,39 @@
+{
+  "backend": "SQLite + CPU PyTorch",
+  "first": {
+    "rows_received": 732,
+    "rows_valid": 732,
+    "rows_rejected": 0,
+    "rows_deduplicated": 0,
+    "rows_written": 732,
+    "rows_target_total": 732,
+    "rows_inserted": 732,
+    "rows_updated": 0,
+    "rows_unchanged": 0,
+    "rows_stale": 0,
+    "rows_deleted": 0,
+    "rows_soft_deleted": 0,
+    "rows_metadata_updated": 0,
+    "delta_version": null,
+    "rows_scored": 732
+  },
+  "replay": {
+    "rows_received": 732,
+    "rows_valid": 732,
+    "rows_rejected": 0,
+    "rows_deduplicated": 0,
+    "rows_written": 0,
+    "rows_target_total": 732,
+    "rows_inserted": 0,
+    "rows_updated": 0,
+    "rows_unchanged": 732,
+    "rows_stale": 0,
+    "rows_deleted": 0,
+    "rows_soft_deleted": 0,
+    "rows_metadata_updated": 0,
+    "delta_version": null,
+    "rows_scored": 732
+  },
+  "model_version": "delay_94893ab0def8bf58",
+  "approval": "Synthetic local test only; no approval shipped in reference_model"
+}

@@ -1,0 +1,28 @@
+{
+  "source_mode": "local",
+  "local_source_root": ".",
+  "sqlite_path": "build/multiformat/logistica360.db",
+  "landing_root": "build/multiformat/landing",
+  "max_driver_rows": 50000,
+  "export_paths": [
+    "data/raw/initial",
+    "data/raw/daily/2026-10-11/export_001",
+    "data/raw/daily/2026-10-12/export_001",
+    "data/raw/daily/2026-10-13/export_001",
+    "data/raw/daily/2026-10-14/export_001",
+    "data/raw/daily/2026-10-15/export_001",
+    "data/raw/daily/2026-10-16/export_001",
+    "data/raw/daily/2026-10-17/export_001",
+    "data/raw/daily/2026-10-18/export_001",
+    "data/raw/daily/2026-10-19/export_001",
+    "data/raw/daily/2026-10-20/export_001"
+  ],
+  "environment": "dev",
+  "code_version": "2.1.0",
+  "release_version": "2.1.0",
+  "hash_contract_version": "content_v2",
+  "calendar_start": "2025-10-10",
+  "calendar_end": "2026-10-25",
+  "gold_mode": "incremental",
+  "manifest_name": "manifest.multiformat.json"
+}

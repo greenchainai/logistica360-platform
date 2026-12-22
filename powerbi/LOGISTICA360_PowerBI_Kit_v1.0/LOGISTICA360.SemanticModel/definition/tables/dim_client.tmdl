@@ -1,0 +1,59 @@
+table dim_client
+	lineageTag: 88bcb330-1c68-520b-b47b-f745882c3c99
+
+	column client_id
+		dataType: string
+		isKey
+		lineageTag: 9a2f67ba-271b-552b-892c-9b6f3162feab
+		summarizeBy: none
+		sourceColumn: client_id
+
+	column client_name
+		dataType: string
+		lineageTag: 475dbe5c-4300-5d01-aeb6-dc1ac3a28f2d
+		summarizeBy: none
+		sourceColumn: client_name
+
+	column client_segment
+		dataType: string
+		lineageTag: 205b90e8-e306-5590-aad4-72185d6d5b91
+		summarizeBy: none
+		sourceColumn: client_segment
+
+	column city
+		dataType: string
+		lineageTag: 611b7215-3fc7-5c6e-83d0-01f4296dc72d
+		summarizeBy: none
+		sourceColumn: city
+
+	column province
+		dataType: string
+		lineageTag: 663b07a9-0cb7-5aed-9abd-aea4c94a9072
+		summarizeBy: none
+		sourceColumn: province
+
+	column country
+		dataType: string
+		lineageTag: 81173a5a-5c1a-5d23-a5d3-9aa66e4864ee
+		summarizeBy: none
+		sourceColumn: country
+
+	column is_active
+		dataType: int64
+		lineageTag: 1992241c-4c83-5c78-a019-f247c32cede8
+		summarizeBy: none
+		sourceColumn: is_active
+
+	partition dim_client = m
+		mode: import
+		source =
+				fxReadCsv("dim_client.csv", {
+				 {"client_id", type text},
+				 {"client_name", type text},
+				 {"client_segment", type text},
+				 {"city", type text},
+				 {"province", type text},
+				 {"country", type text},
+				 {"is_active", Int64.Type}
+				})
+

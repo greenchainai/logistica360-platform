@@ -1,0 +1,4032 @@
+{
+  "schema_version": "shipment.api.v1",
+  "entity": "shipments",
+  "pagination": {
+    "page": 1,
+    "total_pages": 1,
+    "total_records": 134,
+    "next_file": null
+  },
+  "data": [
+    {
+      "shipment_id": "SHP-0001556",
+      "order_id": "ORD-0001309",
+      "carrier_id": "CAR-022",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 1052
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-03T21:17:49",
+        "planned_delivery_at": "2026-10-07T21:17:49",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "107.87"
+      },
+      "charges": {
+        "shipping_cost": "94.27"
+      },
+      "created_at": "2026-10-02T21:17:49",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0002201",
+      "order_id": "ORD-0001853",
+      "carrier_id": "CAR-013",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 788
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-03T16:44:24",
+        "planned_delivery_at": "2026-10-07T16:44:24",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "38.31"
+      },
+      "charges": {
+        "shipping_cost": "70.22"
+      },
+      "created_at": "2026-10-02T16:44:24",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0003309",
+      "order_id": "ORD-0002775",
+      "carrier_id": "CAR-002",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 999
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-04T14:35:02",
+        "planned_delivery_at": "2026-10-08T14:35:02",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "277.33"
+      },
+      "charges": {
+        "shipping_cost": "104.12"
+      },
+      "created_at": "2026-10-03T14:35:02",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0003962",
+      "order_id": "ORD-0003309",
+      "carrier_id": "CAR-019",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 754
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-04T15:12:18",
+        "planned_delivery_at": "2026-10-08T15:12:18",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "24.82"
+      },
+      "charges": {
+        "shipping_cost": "66.77"
+      },
+      "created_at": "2026-10-03T15:12:18",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0004838",
+      "order_id": "ORD-0004030",
+      "carrier_id": "CAR-002",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 1019
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-03T23:44:42",
+        "planned_delivery_at": "2026-10-07T23:44:42",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "190.89"
+      },
+      "charges": {
+        "shipping_cost": "98.6"
+      },
+      "created_at": "2026-10-02T23:44:42",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0005317",
+      "order_id": "ORD-0004429",
+      "carrier_id": "CAR-022",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 825
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-04T04:08:28",
+        "planned_delivery_at": "2026-10-08T04:08:28",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "153.16"
+      },
+      "charges": {
+        "shipping_cost": "82.0"
+      },
+      "created_at": "2026-10-03T04:08:28",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0005467",
+      "order_id": "ORD-0004553",
+      "carrier_id": "CAR-023",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 133
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-04T14:02:33",
+        "planned_delivery_at": "2026-10-08T14:02:33",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "90.87"
+      },
+      "charges": {
+        "shipping_cost": "28.58"
+      },
+      "created_at": "2026-10-03T14:02:33",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0007319",
+      "order_id": "ORD-0006091",
+      "carrier_id": "CAR-013",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 408
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-04T23:20:18",
+        "planned_delivery_at": "2026-10-08T23:20:18",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "420.76"
+      },
+      "charges": {
+        "shipping_cost": "74.22"
+      },
+      "created_at": "2026-10-03T23:20:18",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0010169",
+      "order_id": "ORD-0008446",
+      "carrier_id": "CAR-019",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 245
+      },
+      "schedule": {
+        "dispatch_at": "2026-10-04T23:05:58",
+        "planned_delivery_at": "2026-10-08T23:05:58",
+        "actual_delivery_at": "2026-10-10T21:00:00"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "277.51"
+      },
+      "charges": {
+        "shipping_cost": "51.35"
+      },
+      "created_at": "2026-10-03T23:05:58",
+      "updated_at": "2026-10-10T21:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012037",
+      "order_id": "ORD-0010001",
+      "carrier_id": "CAR-008",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 55
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "47.67"
+      },
+      "charges": {
+        "shipping_cost": "19.66"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012038",
+      "order_id": "ORD-0010002",
+      "carrier_id": "CAR-014",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 326
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "194.73"
+      },
+      "charges": {
+        "shipping_cost": "50.4"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012039",
+      "order_id": "ORD-0010002",
+      "carrier_id": "CAR-024",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 613
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "194.73"
+      },
+      "charges": {
+        "shipping_cost": "70.49"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012040",
+      "order_id": "ORD-0010003",
+      "carrier_id": "CAR-006",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 605
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "106.65"
+      },
+      "charges": {
+        "shipping_cost": "62.88"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012041",
+      "order_id": "ORD-0010004",
+      "carrier_id": "CAR-021",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 1028
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "114.06"
+      },
+      "charges": {
+        "shipping_cost": "93.08"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012042",
+      "order_id": "ORD-0010004",
+      "carrier_id": "CAR-002",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 532
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "114.06"
+      },
+      "charges": {
+        "shipping_cost": "58.36"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012043",
+      "order_id": "ORD-0010005",
+      "carrier_id": "CAR-016",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 322
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "457.7"
+      },
+      "charges": {
+        "shipping_cost": "71.16"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012044",
+      "order_id": "ORD-0010006",
+      "carrier_id": "CAR-002",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 505
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "136.48"
+      },
+      "charges": {
+        "shipping_cost": "58.27"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012045",
+      "order_id": "ORD-0010006",
+      "carrier_id": "CAR-003",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 804
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "136.48"
+      },
+      "charges": {
+        "shipping_cost": "79.2"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012046",
+      "order_id": "ORD-0010007",
+      "carrier_id": "CAR-009",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 299
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "8.48"
+      },
+      "charges": {
+        "shipping_cost": "33.61"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012047",
+      "order_id": "ORD-0010008",
+      "carrier_id": "CAR-022",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 365
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "254.31"
+      },
+      "charges": {
+        "shipping_cost": "57.89"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012048",
+      "order_id": "ORD-0010009",
+      "carrier_id": "CAR-008",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 1030
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "237.01"
+      },
+      "charges": {
+        "shipping_cost": "103.06"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012049",
+      "order_id": "ORD-0010010",
+      "carrier_id": "CAR-023",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 454
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "70.44"
+      },
+      "charges": {
+        "shipping_cost": "49.41"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012050",
+      "order_id": "ORD-0010010",
+      "carrier_id": "CAR-029",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 728
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "70.44"
+      },
+      "charges": {
+        "shipping_cost": "68.59"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012051",
+      "order_id": "ORD-0010011",
+      "carrier_id": "CAR-025",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 776
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "262.69"
+      },
+      "charges": {
+        "shipping_cost": "87.34"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012052",
+      "order_id": "ORD-0010012",
+      "carrier_id": "CAR-005",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 345
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "90.89"
+      },
+      "charges": {
+        "shipping_cost": "43.42"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012053",
+      "order_id": "ORD-0010012",
+      "carrier_id": "CAR-019",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 617
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "90.89"
+      },
+      "charges": {
+        "shipping_cost": "62.46"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012054",
+      "order_id": "ORD-0010013",
+      "carrier_id": "CAR-004",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 1065
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "108.72"
+      },
+      "charges": {
+        "shipping_cost": "95.25"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012055",
+      "order_id": "ORD-0010014",
+      "carrier_id": "CAR-030",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 1094
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "260.68"
+      },
+      "charges": {
+        "shipping_cost": "109.43"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012056",
+      "order_id": "ORD-0010015",
+      "carrier_id": "CAR-026",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 778
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "251.09"
+      },
+      "charges": {
+        "shipping_cost": "86.55"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012057",
+      "order_id": "ORD-0010016",
+      "carrier_id": "CAR-024",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 723
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "257.8"
+      },
+      "charges": {
+        "shipping_cost": "83.23"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012058",
+      "order_id": "ORD-0010017",
+      "carrier_id": "CAR-016",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 194
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "41.82"
+      },
+      "charges": {
+        "shipping_cost": "28.93"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012059",
+      "order_id": "ORD-0010018",
+      "carrier_id": "CAR-020",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 268
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "365.91"
+      },
+      "charges": {
+        "shipping_cost": "60.03"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012060",
+      "order_id": "ORD-0010019",
+      "carrier_id": "CAR-019",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 430
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "439.76"
+      },
+      "charges": {
+        "shipping_cost": "77.28"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012061",
+      "order_id": "ORD-0010020",
+      "carrier_id": "CAR-025",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 970
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "425.76"
+      },
+      "charges": {
+        "shipping_cost": "113.96"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012062",
+      "order_id": "ORD-0010021",
+      "carrier_id": "CAR-030",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 737
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "271.38"
+      },
+      "charges": {
+        "shipping_cost": "85.3"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012063",
+      "order_id": "ORD-0010022",
+      "carrier_id": "CAR-009",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 927
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "378.11"
+      },
+      "charges": {
+        "shipping_cost": "107.14"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012064",
+      "order_id": "ORD-0010023",
+      "carrier_id": "CAR-013",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 354
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "227.29"
+      },
+      "charges": {
+        "shipping_cost": "54.96"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012065",
+      "order_id": "ORD-0010024",
+      "carrier_id": "CAR-021",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 695
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "24.18"
+      },
+      "charges": {
+        "shipping_cost": "62.58"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012066",
+      "order_id": "ORD-0010025",
+      "carrier_id": "CAR-007",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 345
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "355.52"
+      },
+      "charges": {
+        "shipping_cost": "64.59"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012067",
+      "order_id": "ORD-0010026",
+      "carrier_id": "CAR-005",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 850
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "10.76"
+      },
+      "charges": {
+        "shipping_cost": "72.36"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012068",
+      "order_id": "ORD-0010026",
+      "carrier_id": "CAR-004",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 924
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "10.76"
+      },
+      "charges": {
+        "shipping_cost": "77.54"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012069",
+      "order_id": "ORD-0010027",
+      "carrier_id": "CAR-023",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 179
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "139.02"
+      },
+      "charges": {
+        "shipping_cost": "35.65"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012070",
+      "order_id": "ORD-0010028",
+      "carrier_id": "CAR-004",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 355
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "84.84"
+      },
+      "charges": {
+        "shipping_cost": "43.64"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012071",
+      "order_id": "ORD-0010028",
+      "carrier_id": "CAR-020",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 289
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "84.84"
+      },
+      "charges": {
+        "shipping_cost": "39.02"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012072",
+      "order_id": "ORD-0010029",
+      "carrier_id": "CAR-025",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 846
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "0.9"
+      },
+      "charges": {
+        "shipping_cost": "71.29"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012073",
+      "order_id": "ORD-0010029",
+      "carrier_id": "CAR-005",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 1029
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "0.9"
+      },
+      "charges": {
+        "shipping_cost": "84.1"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012074",
+      "order_id": "ORD-0010030",
+      "carrier_id": "CAR-026",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 190
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "13.08"
+      },
+      "charges": {
+        "shipping_cost": "26.35"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012075",
+      "order_id": "ORD-0010031",
+      "carrier_id": "CAR-014",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 525
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "52.48"
+      },
+      "charges": {
+        "shipping_cost": "52.95"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012076",
+      "order_id": "ORD-0010032",
+      "carrier_id": "CAR-001",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 345
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "231.59"
+      },
+      "charges": {
+        "shipping_cost": "54.68"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012077",
+      "order_id": "ORD-0010032",
+      "carrier_id": "CAR-017",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 401
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "231.59"
+      },
+      "charges": {
+        "shipping_cost": "58.6"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012078",
+      "order_id": "ORD-0010033",
+      "carrier_id": "CAR-026",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 696
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "310.0"
+      },
+      "charges": {
+        "shipping_cost": "85.52"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012079",
+      "order_id": "ORD-0010033",
+      "carrier_id": "CAR-025",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 352
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "310.0"
+      },
+      "charges": {
+        "shipping_cost": "61.44"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012080",
+      "order_id": "ORD-0010034",
+      "carrier_id": "CAR-008",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 124
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "219.15"
+      },
+      "charges": {
+        "shipping_cost": "38.21"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012081",
+      "order_id": "ORD-0010035",
+      "carrier_id": "CAR-030",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 441
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "6.25"
+      },
+      "charges": {
+        "shipping_cost": "43.37"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012082",
+      "order_id": "ORD-0010035",
+      "carrier_id": "CAR-016",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 751
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "6.25"
+      },
+      "charges": {
+        "shipping_cost": "65.07"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012083",
+      "order_id": "ORD-0010036",
+      "carrier_id": "CAR-008",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 858
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "50.88"
+      },
+      "charges": {
+        "shipping_cost": "76.13"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012084",
+      "order_id": "ORD-0010037",
+      "carrier_id": "CAR-001",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 395
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "146.25"
+      },
+      "charges": {
+        "shipping_cost": "51.35"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012085",
+      "order_id": "ORD-0010038",
+      "carrier_id": "CAR-028",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 1096
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "192.96"
+      },
+      "charges": {
+        "shipping_cost": "104.16"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012086",
+      "order_id": "ORD-0010039",
+      "carrier_id": "CAR-012",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 414
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "161.85"
+      },
+      "charges": {
+        "shipping_cost": "53.93"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012087",
+      "order_id": "ORD-0010040",
+      "carrier_id": "CAR-027",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 131
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "9.99"
+      },
+      "charges": {
+        "shipping_cost": "21.97"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012088",
+      "order_id": "ORD-0010040",
+      "carrier_id": "CAR-006",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 555
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "9.99"
+      },
+      "charges": {
+        "shipping_cost": "51.65"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012089",
+      "order_id": "ORD-0010041",
+      "carrier_id": "CAR-015",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 898
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "25.94"
+      },
+      "charges": {
+        "shipping_cost": "76.94"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012090",
+      "order_id": "ORD-0010041",
+      "carrier_id": "CAR-021",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 356
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "25.94"
+      },
+      "charges": {
+        "shipping_cost": "39.0"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012091",
+      "order_id": "ORD-0010042",
+      "carrier_id": "CAR-027",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 1091
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "265.87"
+      },
+      "charges": {
+        "shipping_cost": "109.64"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012092",
+      "order_id": "ORD-0010043",
+      "carrier_id": "CAR-020",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 722
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "193.35"
+      },
+      "charges": {
+        "shipping_cost": "78.01"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012093",
+      "order_id": "ORD-0010044",
+      "carrier_id": "CAR-019",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 838
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "455.68"
+      },
+      "charges": {
+        "shipping_cost": "107.11"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012094",
+      "order_id": "ORD-0010045",
+      "carrier_id": "CAR-005",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 132
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "71.9"
+      },
+      "charges": {
+        "shipping_cost": "26.99"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012095",
+      "order_id": "ORD-0010046",
+      "carrier_id": "CAR-019",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 74
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "145.86"
+      },
+      "charges": {
+        "shipping_cost": "28.85"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012096",
+      "order_id": "ORD-0010046",
+      "carrier_id": "CAR-021",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 41
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "145.86"
+      },
+      "charges": {
+        "shipping_cost": "26.54"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012097",
+      "order_id": "ORD-0010047",
+      "carrier_id": "CAR-026",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 562
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "5.46"
+      },
+      "charges": {
+        "shipping_cost": "51.78"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012098",
+      "order_id": "ORD-0010047",
+      "carrier_id": "CAR-010",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 705
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "5.46"
+      },
+      "charges": {
+        "shipping_cost": "61.79"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012099",
+      "order_id": "ORD-0010048",
+      "carrier_id": "CAR-027",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 680
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "175.14"
+      },
+      "charges": {
+        "shipping_cost": "73.61"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012100",
+      "order_id": "ORD-0010048",
+      "carrier_id": "CAR-014",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 510
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "175.14"
+      },
+      "charges": {
+        "shipping_cost": "61.71"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012101",
+      "order_id": "ORD-0010049",
+      "carrier_id": "CAR-005",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 303
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "149.97"
+      },
+      "charges": {
+        "shipping_cost": "45.21"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012102",
+      "order_id": "ORD-0010050",
+      "carrier_id": "CAR-019",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 744
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "52.78"
+      },
+      "charges": {
+        "shipping_cost": "68.3"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012103",
+      "order_id": "ORD-0010051",
+      "carrier_id": "CAR-001",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 943
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "224.0"
+      },
+      "charges": {
+        "shipping_cost": "95.93"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012104",
+      "order_id": "ORD-0010052",
+      "carrier_id": "CAR-002",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 530
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "105.12"
+      },
+      "charges": {
+        "shipping_cost": "57.51"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012105",
+      "order_id": "ORD-0010052",
+      "carrier_id": "CAR-027",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 833
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "105.12"
+      },
+      "charges": {
+        "shipping_cost": "78.72"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012106",
+      "order_id": "ORD-0010053",
+      "carrier_id": "CAR-024",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 386
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "69.2"
+      },
+      "charges": {
+        "shipping_cost": "44.56"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012107",
+      "order_id": "ORD-0010054",
+      "carrier_id": "CAR-001",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 872
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "463.43"
+      },
+      "charges": {
+        "shipping_cost": "110.11"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012108",
+      "order_id": "ORD-0010055",
+      "carrier_id": "CAR-014",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 828
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "189.43"
+      },
+      "charges": {
+        "shipping_cost": "85.11"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012109",
+      "order_id": "ORD-0010055",
+      "carrier_id": "CAR-013",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 299
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "189.43"
+      },
+      "charges": {
+        "shipping_cost": "48.08"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012110",
+      "order_id": "ORD-0010056",
+      "carrier_id": "CAR-012",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 612
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "237.43"
+      },
+      "charges": {
+        "shipping_cost": "73.83"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012111",
+      "order_id": "ORD-0010057",
+      "carrier_id": "CAR-013",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 1083
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "57.46"
+      },
+      "charges": {
+        "shipping_cost": "92.41"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012112",
+      "order_id": "ORD-0010058",
+      "carrier_id": "CAR-001",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 58
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "15.51"
+      },
+      "charges": {
+        "shipping_cost": "17.3"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012113",
+      "order_id": "ORD-0010058",
+      "carrier_id": "CAR-026",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 592
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "15.51"
+      },
+      "charges": {
+        "shipping_cost": "54.68"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012114",
+      "order_id": "ORD-0010059",
+      "carrier_id": "CAR-007",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 579
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "153.69"
+      },
+      "charges": {
+        "shipping_cost": "64.83"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012115",
+      "order_id": "ORD-0010060",
+      "carrier_id": "CAR-009",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 225
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "111.28"
+      },
+      "charges": {
+        "shipping_cost": "36.65"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012116",
+      "order_id": "ORD-0010060",
+      "carrier_id": "CAR-008",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 943
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "111.28"
+      },
+      "charges": {
+        "shipping_cost": "86.91"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012117",
+      "order_id": "ORD-0010061",
+      "carrier_id": "CAR-002",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 1035
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "98.04"
+      },
+      "charges": {
+        "shipping_cost": "92.29"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012118",
+      "order_id": "ORD-0010061",
+      "carrier_id": "CAR-026",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 697
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "98.04"
+      },
+      "charges": {
+        "shipping_cost": "68.63"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012119",
+      "order_id": "ORD-0010062",
+      "carrier_id": "CAR-020",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 574
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "71.58"
+      },
+      "charges": {
+        "shipping_cost": "57.91"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012120",
+      "order_id": "ORD-0010063",
+      "carrier_id": "CAR-028",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 282
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "326.55"
+      },
+      "charges": {
+        "shipping_cost": "57.86"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012121",
+      "order_id": "ORD-0010064",
+      "carrier_id": "CAR-010",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 896
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "158.13"
+      },
+      "charges": {
+        "shipping_cost": "87.37"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012122",
+      "order_id": "ORD-0010065",
+      "carrier_id": "CAR-016",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 100
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "233.46"
+      },
+      "charges": {
+        "shipping_cost": "37.68"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012123",
+      "order_id": "ORD-0010066",
+      "carrier_id": "CAR-020",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 1067
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "536.53"
+      },
+      "charges": {
+        "shipping_cost": "129.61"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012124",
+      "order_id": "ORD-0010067",
+      "carrier_id": "CAR-003",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 957
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "98.93"
+      },
+      "charges": {
+        "shipping_cost": "86.9"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012125",
+      "order_id": "ORD-0010068",
+      "carrier_id": "CAR-003",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 557
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "173.57"
+      },
+      "charges": {
+        "shipping_cost": "64.88"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012126",
+      "order_id": "ORD-0010069",
+      "carrier_id": "CAR-024",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 680
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "199.82"
+      },
+      "charges": {
+        "shipping_cost": "75.59"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012127",
+      "order_id": "ORD-0010070",
+      "carrier_id": "CAR-027",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 994
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "163.27"
+      },
+      "charges": {
+        "shipping_cost": "94.64"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012128",
+      "order_id": "ORD-0010071",
+      "carrier_id": "CAR-013",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 1047
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "515.43"
+      },
+      "charges": {
+        "shipping_cost": "126.52"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012129",
+      "order_id": "ORD-0010072",
+      "carrier_id": "CAR-001",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 431
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "171.81"
+      },
+      "charges": {
+        "shipping_cost": "55.91"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012130",
+      "order_id": "ORD-0010073",
+      "carrier_id": "CAR-013",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 504
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "371.77"
+      },
+      "charges": {
+        "shipping_cost": "77.02"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012131",
+      "order_id": "ORD-0010074",
+      "carrier_id": "CAR-029",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 834
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "305.96"
+      },
+      "charges": {
+        "shipping_cost": "94.86"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012132",
+      "order_id": "ORD-0010075",
+      "carrier_id": "CAR-008",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 314
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "119.07"
+      },
+      "charges": {
+        "shipping_cost": "43.51"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012133",
+      "order_id": "ORD-0010076",
+      "carrier_id": "CAR-001",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 427
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "75.4"
+      },
+      "charges": {
+        "shipping_cost": "47.92"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012134",
+      "order_id": "ORD-0010077",
+      "carrier_id": "CAR-028",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 584
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "69.08"
+      },
+      "charges": {
+        "shipping_cost": "58.41"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012135",
+      "order_id": "ORD-0010077",
+      "carrier_id": "CAR-003",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 666
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "69.08"
+      },
+      "charges": {
+        "shipping_cost": "64.15"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012136",
+      "order_id": "ORD-0010078",
+      "carrier_id": "CAR-012",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 274
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "247.5"
+      },
+      "charges": {
+        "shipping_cost": "50.98"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012137",
+      "order_id": "ORD-0010079",
+      "carrier_id": "CAR-009",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 953
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "385.6"
+      },
+      "charges": {
+        "shipping_cost": "109.56"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012138",
+      "order_id": "ORD-0010080",
+      "carrier_id": "CAR-022",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 67
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "350.64"
+      },
+      "charges": {
+        "shipping_cost": "44.74"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012139",
+      "order_id": "ORD-0010081",
+      "carrier_id": "CAR-020",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 879
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "499.88"
+      },
+      "charges": {
+        "shipping_cost": "113.52"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012140",
+      "order_id": "ORD-0010082",
+      "carrier_id": "CAR-017",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 639
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "87.92"
+      },
+      "charges": {
+        "shipping_cost": "63.76"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012141",
+      "order_id": "ORD-0010083",
+      "carrier_id": "CAR-020",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 779
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "416.95"
+      },
+      "charges": {
+        "shipping_cost": "99.89"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012142",
+      "order_id": "ORD-0010084",
+      "carrier_id": "CAR-001",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 919
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "202.43"
+      },
+      "charges": {
+        "shipping_cost": "92.52"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012143",
+      "order_id": "ORD-0010085",
+      "carrier_id": "CAR-020",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 901
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "128.5"
+      },
+      "charges": {
+        "shipping_cost": "85.35"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012144",
+      "order_id": "ORD-0010086",
+      "carrier_id": "CAR-022",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 540
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "475.38"
+      },
+      "charges": {
+        "shipping_cost": "87.83"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012145",
+      "order_id": "ORD-0010087",
+      "carrier_id": "CAR-021",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 471
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "54.55"
+      },
+      "charges": {
+        "shipping_cost": "49.33"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012146",
+      "order_id": "ORD-0010087",
+      "carrier_id": "CAR-002",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 179
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "54.55"
+      },
+      "charges": {
+        "shipping_cost": "28.89"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012147",
+      "order_id": "ORD-0010088",
+      "carrier_id": "CAR-018",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 750
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "7.88"
+      },
+      "charges": {
+        "shipping_cost": "65.13"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012148",
+      "order_id": "ORD-0010088",
+      "carrier_id": "CAR-023",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 1099
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "7.88"
+      },
+      "charges": {
+        "shipping_cost": "89.56"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012149",
+      "order_id": "ORD-0010089",
+      "carrier_id": "CAR-021",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 389
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "197.19"
+      },
+      "charges": {
+        "shipping_cost": "55.01"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012150",
+      "order_id": "ORD-0010090",
+      "carrier_id": "CAR-029",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 177
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "199.99"
+      },
+      "charges": {
+        "shipping_cost": "40.39"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012151",
+      "order_id": "ORD-0010091",
+      "carrier_id": "CAR-004",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Barcelona",
+          "province": "Barcelona"
+        },
+        "distance_km": 452
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "489.98"
+      },
+      "charges": {
+        "shipping_cost": "82.84"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012152",
+      "order_id": "ORD-0010092",
+      "carrier_id": "CAR-024",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 217
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "113.95"
+      },
+      "charges": {
+        "shipping_cost": "36.31"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012153",
+      "order_id": "ORD-0010093",
+      "carrier_id": "CAR-021",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 779
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "477.74"
+      },
+      "charges": {
+        "shipping_cost": "104.75"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012154",
+      "order_id": "ORD-0010094",
+      "carrier_id": "CAR-014",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 1035
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "211.15"
+      },
+      "charges": {
+        "shipping_cost": "101.34"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012155",
+      "order_id": "ORD-0010095",
+      "carrier_id": "CAR-028",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 273
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "155.35"
+      },
+      "charges": {
+        "shipping_cost": "43.54"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012156",
+      "order_id": "ORD-0010095",
+      "carrier_id": "CAR-011",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "distance_km": 343
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "155.35"
+      },
+      "charges": {
+        "shipping_cost": "48.44"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012157",
+      "order_id": "ORD-0010096",
+      "carrier_id": "CAR-030",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Valencia",
+          "province": "Valencia"
+        },
+        "distance_km": 220
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "174.44"
+      },
+      "charges": {
+        "shipping_cost": "41.36"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012158",
+      "order_id": "ORD-0010097",
+      "carrier_id": "CAR-015",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Bilbao",
+          "province": "Bizkaia"
+        },
+        "distance_km": 108
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-13T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "63.55"
+      },
+      "charges": {
+        "shipping_cost": "24.64"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012159",
+      "order_id": "ORD-0010098",
+      "carrier_id": "CAR-010",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 619
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "96.74"
+      },
+      "charges": {
+        "shipping_cost": "63.07"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012160",
+      "order_id": "ORD-0010099",
+      "carrier_id": "CAR-016",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 905
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "496.3"
+      },
+      "charges": {
+        "shipping_cost": "115.05"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    },
+    {
+      "shipment_id": "SHP-0012161",
+      "order_id": "ORD-0010100",
+      "carrier_id": "CAR-014",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Zaragoza",
+          "province": "Zaragoza"
+        },
+        "distance_km": 251
+      },
+      "schedule": {
+        "dispatch_at": null,
+        "planned_delivery_at": "2026-10-15T12:00:00",
+        "actual_delivery_at": null
+      },
+      "shipment_status": "PLANNED",
+      "cargo": {
+        "weight_kg": "186.6"
+      },
+      "charges": {
+        "shipping_cost": "44.5"
+      },
+      "created_at": "2026-10-10T12:00:00",
+      "updated_at": "2026-10-10T12:00:00"
+    }
+  ]
+}

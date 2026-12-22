@@ -1,0 +1,13 @@
+﻿from_table,from_column,to_table,to_column,cardinality,filter_direction,active
+dim_client,client_id,fact_order_line,client_id,one-to-many,single,true
+dim_product,product_code,fact_order_line,product_code,one-to-many,single,true
+dim_date,date_key,fact_order_line,order_date_key,one-to-many,single,true
+dim_client,client_id,fact_shipment,client_id,one-to-many,single,true
+dim_carrier,carrier_id,fact_shipment,carrier_id,one-to-many,single,true
+dim_date,date_key,fact_shipment,dispatch_date_key,one-to-many,single,true
+dim_client,client_id,fact_incident,client_id,one-to-many,single,true
+dim_carrier,carrier_id,fact_incident,carrier_id,one-to-many,single,true
+dim_date,date_key,fact_incident,incident_date_key,one-to-many,single,true
+dim_client,client_id,fact_risk_current,client_id,one-to-many,single,true
+dim_carrier,carrier_id,fact_risk_current,carrier_id,one-to-many,single,true
+dim_date,date_key,fact_risk_current,dispatch_date_key,one-to-many,single,true

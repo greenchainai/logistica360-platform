@@ -1,0 +1,44 @@
+{
+  "kind": "documentation-only-not-importable",
+  "name": "PL_Logistica360_Multiformat",
+  "concurrency": 1,
+  "parameters": [
+    "CONFIG_PATH",
+    "EXPORT_PATH",
+    "SOURCE_COMMIT_SHA",
+    "BATCH_ID"
+  ],
+  "activities": [
+    {
+      "name": "Discover and pin commit",
+      "requires": "complete manifest and immutable SHA"
+    },
+    {
+      "name": "Mixed ingest through Gold",
+      "entry": "NB_110_Multiformat_Master",
+      "requires": "separate Lakehouse; fixed source commit; six entity manifests; code loops publications in order"
+    },
+    {
+      "name": "Confirm cut",
+      "requires": "seven Gold checkpoints with same batch/signature"
+    },
+    {
+      "name": "Prepare features and infer",
+      "entry": [
+        "NB_400_ML_Prepare",
+        "NB_430_ML_Predict"
+      ],
+      "requires": "approved model; separate ML lifecycle"
+    }
+  ],
+  "not_in_daily_flow": [
+    "NB_410_ML_Train",
+    "NB_420_ML_Approve"
+  ],
+  "deployment": "DEV to PRE to PRO; tenant items and identities must be provisioned",
+  "source_formats": [
+    "CSV",
+    "JSON",
+    "JSONL"
+  ]
+}

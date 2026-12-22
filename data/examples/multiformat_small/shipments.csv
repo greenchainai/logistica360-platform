@@ -1,0 +1,4 @@
+shipment_id,order_id,carrier_id,origin_city,origin_province,destination_city,destination_province,dispatch_at,planned_delivery_at,actual_delivery_at,shipment_status,distance_km,weight_kg,shipping_cost,created_at,updated_at
+SHP-0000001,ORD-0000001,CAR-015,Madrid,Madrid,Sevilla,Sevilla,2026-01-26T20:48:30,2026-01-28T20:48:30,2026-01-28T12:48:30,DELIVERED,698,216.85,78.21,2026-01-25T20:48:30,2026-01-28T12:48:30
+SHP-0000003,ORD-0000003,CAR-025,Madrid,Madrid,Sevilla,Sevilla,2026-05-11T07:32:32,2026-05-15T07:32:32,2026-05-15T15:32:32,DELIVERED,68,176.3,30.86,2026-05-10T07:32:32,2026-05-15T15:32:32
+SHP-0000004,ORD-0000003,CAR-020,Madrid,Madrid,Sevilla,Sevilla,2026-05-11T07:32:32,2026-05-15T07:32:32,2026-05-15T02:32:32,DELIVERED,88,176.3,32.26,2026-05-10T07:32:32,2026-05-15T02:32:32

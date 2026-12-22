@@ -1,0 +1,18 @@
+{
+  "source_mode": "local",
+  "local_source_root": ".",
+  "sqlite_path": "build/multiformat_small/logistica360.db",
+  "landing_root": "build/multiformat_small/landing",
+  "max_driver_rows": 50000,
+  "export_paths": [
+    "data/examples/multiformat_small"
+  ],
+  "environment": "dev",
+  "code_version": "2.1.0",
+  "release_version": "2.1.0",
+  "hash_contract_version": "content_v2",
+  "calendar_start": "2025-10-10",
+  "calendar_end": "2026-10-25",
+  "gold_mode": "incremental",
+  "manifest_name": "manifest.multiformat.json"
+}

@@ -1,0 +1,3 @@
+# Local integration test only. Do not install these over the Fabric runtime.
+pyspark==4.0.1
+delta-spark==4.0.0

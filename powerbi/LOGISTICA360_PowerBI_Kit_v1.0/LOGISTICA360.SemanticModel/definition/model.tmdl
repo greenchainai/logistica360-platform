@@ -1,0 +1,27 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["audit_attempts","control_latest","data_health","dim_carrier","dim_client","dim_date","dim_product","fact_incident","fact_order_line","fact_risk_current","fact_shipment","Medidas","pDataFolder","fxReadCsv"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table audit_attempts
+ref table control_latest
+ref table data_health
+ref table dim_carrier
+ref table dim_client
+ref table dim_date
+ref table dim_product
+ref table fact_incident
+ref table fact_order_line
+ref table fact_risk_current
+ref table fact_shipment
+ref table Medidas
+

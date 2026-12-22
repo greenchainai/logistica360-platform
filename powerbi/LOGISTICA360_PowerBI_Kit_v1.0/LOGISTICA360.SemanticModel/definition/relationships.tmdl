@@ -1,0 +1,48 @@
+relationship 0c59daa3-0683-5225-938b-ad4c57bf5e97
+	fromColumn: fact_order_line.client_id
+	toColumn: dim_client.client_id
+
+relationship bba4d29b-f99e-54c9-9ba2-94446a39b385
+	fromColumn: fact_order_line.product_code
+	toColumn: dim_product.product_code
+
+relationship 239cad32-dd44-5f86-8a68-270b21bf0f97
+	fromColumn: fact_order_line.order_date_key
+	toColumn: dim_date.date_key
+
+relationship b2a4488d-7709-5015-9d8f-04193b94f847
+	fromColumn: fact_shipment.client_id
+	toColumn: dim_client.client_id
+
+relationship 3f82a94c-e29b-522f-b133-5f198876acc3
+	fromColumn: fact_shipment.carrier_id
+	toColumn: dim_carrier.carrier_id
+
+relationship 4735b421-2cf9-5d4e-a306-4a0ba94a957e
+	fromColumn: fact_shipment.dispatch_date_key
+	toColumn: dim_date.date_key
+
+relationship 61855904-6f49-5cd5-be52-8d1f923dcc26
+	fromColumn: fact_incident.client_id
+	toColumn: dim_client.client_id
+
+relationship 13963b34-dd39-5bd5-80d0-e77299839f1d
+	fromColumn: fact_incident.carrier_id
+	toColumn: dim_carrier.carrier_id
+
+relationship a094340c-6059-5af0-acdc-aab16955c265
+	fromColumn: fact_incident.incident_date_key
+	toColumn: dim_date.date_key
+
+relationship 7869561f-0811-5536-9047-91342c3b9759
+	fromColumn: fact_risk_current.client_id
+	toColumn: dim_client.client_id
+
+relationship 3436541b-1ce3-5adb-bb73-77cce7af84b3
+	fromColumn: fact_risk_current.carrier_id
+	toColumn: dim_carrier.carrier_id
+
+relationship 855ed394-dae9-5d9c-9b2b-4c48176037ee
+	fromColumn: fact_risk_current.dispatch_date_key
+	toColumn: dim_date.date_key
+

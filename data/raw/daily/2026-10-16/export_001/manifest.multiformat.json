@@ -1,0 +1,86 @@
+{
+  "schema_version": "multiformat.v1",
+  "mode": "delta_upsert",
+  "timezone": "Europe/Madrid",
+  "export_completed_at": "2026-10-16T00:00:00",
+  "files": [
+    {
+      "entity": "clients",
+      "format": "csv_v1",
+      "file": "clients.csv",
+      "rows": 6,
+      "parts": [
+        {
+          "file": "clients.csv",
+          "rows": 6,
+          "sha256": "55a61538f36a13ac331bbd01f38957d05dd6025e962d093c16d60230b4c73474"
+        }
+      ]
+    },
+    {
+      "entity": "orders",
+      "format": "csv_v1",
+      "file": "orders.csv",
+      "rows": 151,
+      "parts": [
+        {
+          "file": "orders.csv",
+          "rows": 151,
+          "sha256": "c1b5d0722aaa525c2fe505127306134bbd98a865789633d3423cfdf07271a696"
+        }
+      ]
+    },
+    {
+      "entity": "order_lines",
+      "format": "csv_v1",
+      "file": "order_lines.csv",
+      "rows": 247,
+      "parts": [
+        {
+          "file": "order_lines.csv",
+          "rows": 247,
+          "sha256": "66cee7b2c33232ba50853ed5a62fde288665596e526908e82d862409a98012d7"
+        }
+      ]
+    },
+    {
+      "entity": "carriers",
+      "format": "csv_v1",
+      "file": "carriers.csv",
+      "rows": 0,
+      "parts": [
+        {
+          "file": "carriers.csv",
+          "rows": 0,
+          "sha256": "9bb858ef9a2082537330689e0dc1848299e43d2cf8744bdda4ca3cfae1b67532"
+        }
+      ]
+    },
+    {
+      "entity": "shipments",
+      "format": "json_api_v1",
+      "file": "shipments.page_001.json",
+      "rows": 181,
+      "parts": [
+        {
+          "file": "shipments.page_001.json",
+          "rows": 181,
+          "sha256": "3d20717c7afb03d8a9ce7fd97a341b016b7c35f7ffb97a23ee307d2c2df14901"
+        }
+      ]
+    },
+    {
+      "entity": "incidents",
+      "format": "jsonl_v1",
+      "file": "incidents.events.jsonl",
+      "rows": 5,
+      "parts": [
+        {
+          "file": "incidents.events.jsonl",
+          "rows": 5,
+          "sha256": "c0831369ab618c7c6e4f9e2526455659710cacca930e0517ef8d9d01d402ddac"
+        }
+      ]
+    }
+  ]
+}

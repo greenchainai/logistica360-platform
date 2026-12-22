@@ -1,0 +1,2 @@
+incident_id,shipment_id,incident_at,incident_type,severity,incident_status,description,resolved_at,created_at,updated_at
+INC-0000001,SHP-0000003,2026-05-11T13:32:32,TRAFFIC,HIGH,RESOLVED,Incidencia simulada de transporte,2026-05-15T15:32:32,2026-05-11T13:32:32,2026-05-15T15:32:32

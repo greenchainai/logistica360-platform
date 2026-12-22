@@ -1,0 +1,126 @@
+{
+  "clients": {
+    "primary_key": [
+      "client_id"
+    ],
+    "columns": [
+      "client_id",
+      "client_name",
+      "tax_id",
+      "client_segment",
+      "city",
+      "province",
+      "postal_code",
+      "country",
+      "registration_date",
+      "is_active",
+      "created_at",
+      "updated_at"
+    ],
+    "nullable": []
+  },
+  "orders": {
+    "primary_key": [
+      "order_id"
+    ],
+    "columns": [
+      "order_id",
+      "client_id",
+      "order_date",
+      "requested_delivery_date",
+      "order_status",
+      "sales_channel",
+      "destination_city",
+      "destination_province",
+      "destination_postal_code",
+      "destination_country",
+      "currency",
+      "created_at",
+      "updated_at"
+    ],
+    "nullable": []
+  },
+  "order_lines": {
+    "primary_key": [
+      "order_id",
+      "line_number"
+    ],
+    "columns": [
+      "order_id",
+      "line_number",
+      "product_code",
+      "product_description",
+      "product_category",
+      "quantity",
+      "unit_price",
+      "discount_pct",
+      "unit_weight_kg",
+      "created_at",
+      "updated_at"
+    ],
+    "nullable": []
+  },
+  "carriers": {
+    "primary_key": [
+      "carrier_id"
+    ],
+    "columns": [
+      "carrier_id",
+      "carrier_name",
+      "transport_type",
+      "service_level",
+      "country",
+      "is_active",
+      "created_at",
+      "updated_at"
+    ],
+    "nullable": []
+  },
+  "shipments": {
+    "primary_key": [
+      "shipment_id"
+    ],
+    "columns": [
+      "shipment_id",
+      "order_id",
+      "carrier_id",
+      "origin_city",
+      "origin_province",
+      "destination_city",
+      "destination_province",
+      "dispatch_at",
+      "planned_delivery_at",
+      "actual_delivery_at",
+      "shipment_status",
+      "distance_km",
+      "weight_kg",
+      "shipping_cost",
+      "created_at",
+      "updated_at"
+    ],
+    "nullable": [
+      "dispatch_at",
+      "actual_delivery_at"
+    ]
+  },
+  "incidents": {
+    "primary_key": [
+      "incident_id"
+    ],
+    "columns": [
+      "incident_id",
+      "shipment_id",
+      "incident_at",
+      "incident_type",
+      "severity",
+      "incident_status",
+      "description",
+      "resolved_at",
+      "created_at",
+      "updated_at"
+    ],
+    "nullable": [
+      "resolved_at"
+    ]
+  }
+}

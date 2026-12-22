@@ -1,0 +1,24 @@
+test_conflict_does_not_partially_write (test_pipeline.MergeTests.test_conflict_does_not_partially_write) ... ok
+test_duplicate_keys (test_pipeline.MergeTests.test_duplicate_keys) ... ok
+test_empty_source_keeps_target (test_pipeline.MergeTests.test_empty_source_keeps_target) ... ok
+test_invalid_decimal_and_quantity (test_pipeline.MergeTests.test_invalid_decimal_and_quantity) ... ok
+test_metadata_then_stale (test_pipeline.MergeTests.test_metadata_then_stale) ... ok
+test_null_keys (test_pipeline.MergeTests.test_null_keys) ... ok
+test_soft_delete_and_replay (test_pipeline.MergeTests.test_soft_delete_and_replay) ... ok
+test_accounting (test_pipeline.PipelineTests.test_accounting) ... ok
+test_calendar_contiguous (test_pipeline.PipelineTests.test_calendar_contiguous) ... ok
+test_final_counts (test_pipeline.PipelineTests.test_final_counts) ... ok
+test_gold_candidate_reduction (test_pipeline.PipelineTests.test_gold_candidate_reduction) ... ok
+test_incremental_gold_matches_full_reconstruction (test_pipeline.PipelineTests.test_incremental_gold_matches_full_reconstruction) ... ok
+test_one_quality_reject (test_pipeline.PipelineTests.test_one_quality_reject) ... ok
+test_plan_survives_silver_commit (test_pipeline.PipelineTests.test_plan_survives_silver_commit) ... ok
+test_raw_integrity_and_expected_anomalies (test_pipeline.PipelineTests.test_raw_integrity_and_expected_anomalies) ... ok
+test_reconciliation (test_pipeline.PipelineTests.test_reconciliation) ... ok
+test_replay (test_pipeline.PipelineTests.test_replay) ... ok
+test_corrupt_file_leaves_no_checkpoint (test_pipeline.TransportTests.test_corrupt_file_leaves_no_checkpoint) ... ok
+test_source_path_escape (test_pipeline.TransportTests.test_source_path_escape) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 29.594s
+
+OK

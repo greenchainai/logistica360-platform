@@ -1,0 +1,11 @@
+test_architecture_and_saved_model (test_ml.MLTests.test_architecture_and_saved_model) ... ok
+test_changed_dataset_blocked (test_ml.MLTests.test_changed_dataset_blocked) ... ok
+test_corrupted_weights_block_scoring (test_ml.MLTests.test_corrupted_weights_block_scoring) ... ok
+test_empty_eligible_population (test_ml.MLTests.test_empty_eligible_population) ... ok
+test_inference_and_replay (test_ml.MLTests.test_inference_and_replay) ... ok
+test_missing_approval_blocks_scoring (test_ml.MLTests.test_missing_approval_blocks_scoring) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.848s
+
+OK

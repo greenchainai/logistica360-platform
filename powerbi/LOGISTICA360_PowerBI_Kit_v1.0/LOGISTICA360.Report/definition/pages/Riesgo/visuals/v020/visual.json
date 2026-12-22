@@ -1,0 +1,223 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "v020",
+  "position": {
+    "x": 20.210526315789473,
+    "y": 320.67368421052629,
+    "z": 8000,
+    "height": 374.56842105263161,
+    "width": 1234.1894736842105,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_risk_current"
+                    }
+                  },
+                  "Property": "shipment_id"
+                }
+              },
+              "queryRef": "fact_risk_current.shipment_id",
+              "nativeQueryRef": "shipment_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_risk_current"
+                    }
+                  },
+                  "Property": "order_id"
+                }
+              },
+              "queryRef": "fact_risk_current.order_id",
+              "nativeQueryRef": "order_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_risk_current"
+                    }
+                  },
+                  "Property": "destination_city"
+                }
+              },
+              "queryRef": "fact_risk_current.destination_city",
+              "nativeQueryRef": "destination_city"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_risk_current"
+                    }
+                  },
+                  "Property": "late_probability"
+                }
+              },
+              "queryRef": "fact_risk_current.late_probability",
+              "nativeQueryRef": "late_probability"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_risk_current"
+                    }
+                  },
+                  "Property": "decision_threshold"
+                }
+              },
+              "queryRef": "fact_risk_current.decision_threshold",
+              "nativeQueryRef": "decision_threshold"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_risk_current"
+                    }
+                  },
+                  "Property": "is_high_risk"
+                }
+              },
+              "queryRef": "fact_risk_current.is_high_risk",
+              "nativeQueryRef": "is_high_risk"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_risk_current"
+                    }
+                  },
+                  "Property": "feature_as_of"
+                }
+              },
+              "queryRef": "fact_risk_current.feature_as_of",
+              "nativeQueryRef": "feature_as_of"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_risk_current"
+                    }
+                  },
+                  "Property": "model_version"
+                }
+              },
+              "queryRef": "fact_risk_current.model_version",
+              "nativeQueryRef": "model_version"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_risk_current"
+                  }
+                },
+                "Property": "is_high_risk"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Expediciones ordenadas por riesgo estimado'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#13374B'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

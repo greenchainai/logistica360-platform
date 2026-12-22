@@ -1,0 +1,135 @@
+table fact_shipment
+	lineageTag: 07087c91-b914-56f1-bcf7-0d1fe521f7bd
+
+	column shipment_id
+		dataType: string
+		lineageTag: 9b9f10dd-9f7d-5f98-96ef-5106fa46cfc7
+		summarizeBy: none
+		sourceColumn: shipment_id
+
+	column order_id
+		dataType: string
+		lineageTag: bc8fc08a-d7dc-5c3e-92b6-299b95dc7f0c
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column client_id
+		dataType: string
+		lineageTag: 107e5b29-90b4-5950-9699-90a1c6bbb411
+		summarizeBy: none
+		sourceColumn: client_id
+
+	column carrier_id
+		dataType: string
+		lineageTag: 5393e063-ef02-50e5-b4d7-2e4aad9ca243
+		summarizeBy: none
+		sourceColumn: carrier_id
+
+	column dispatch_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 3db1f1df-2261-5430-92f6-2c67bc2a6b16
+		summarizeBy: none
+		sourceColumn: dispatch_at
+
+	column planned_delivery_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 95995565-3f4a-51c3-a6d8-85af59110426
+		summarizeBy: none
+		sourceColumn: planned_delivery_at
+
+	column actual_delivery_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 81a4318a-fd07-51cb-9db2-532d4af2ab58
+		summarizeBy: none
+		sourceColumn: actual_delivery_at
+
+	column shipment_status
+		dataType: string
+		lineageTag: 493739ff-67a5-5867-8387-30b431793bb3
+		summarizeBy: none
+		sourceColumn: shipment_status
+
+	column origin_city
+		dataType: string
+		lineageTag: d681a33c-3a3d-59fd-98c7-68e6d0ba3474
+		summarizeBy: none
+		sourceColumn: origin_city
+
+	column destination_city
+		dataType: string
+		lineageTag: d3b07484-2f9b-5f61-a7a4-e3a9b95c8d63
+		summarizeBy: none
+		sourceColumn: destination_city
+
+	column distance_km
+		dataType: double
+		lineageTag: 3d81e6d3-13c1-5173-ad73-d06065dcfbec
+		summarizeBy: none
+		sourceColumn: distance_km
+
+	column weight_kg
+		dataType: double
+		lineageTag: 99c82ffd-908b-5466-82c9-59700ae59516
+		summarizeBy: none
+		sourceColumn: weight_kg
+
+	column shipping_cost
+		dataType: decimal
+		formatString: #,0.00 €;-#,0.00 €;0.00 €
+		lineageTag: fe132ee6-e6a8-53c2-8dcb-74477785db5b
+		summarizeBy: none
+		sourceColumn: shipping_cost
+
+	column is_late
+		dataType: int64
+		lineageTag: 4f1d97b1-8b44-547d-a3eb-32dd7b4df9d4
+		summarizeBy: none
+		sourceColumn: is_late
+
+	column dispatch_date_key
+		dataType: int64
+		isHidden
+		lineageTag: 961f16f2-e3b4-56ce-8f40-67e680b9b473
+		summarizeBy: none
+		sourceColumn: dispatch_date_key
+
+	column planned_delivery_date_key
+		dataType: int64
+		isHidden
+		lineageTag: b69da851-cb81-5024-9efe-669cdaa35254
+		summarizeBy: none
+		sourceColumn: planned_delivery_date_key
+
+	column actual_delivery_date_key
+		dataType: int64
+		isHidden
+		lineageTag: 47d622bc-b617-573a-b797-5dc554b466db
+		summarizeBy: none
+		sourceColumn: actual_delivery_date_key
+
+	partition fact_shipment = m
+		mode: import
+		source =
+				fxReadCsv("fact_shipment.csv", {
+				 {"shipment_id", type text},
+				 {"order_id", type text},
+				 {"client_id", type text},
+				 {"carrier_id", type text},
+				 {"dispatch_at", type datetime},
+				 {"planned_delivery_at", type datetime},
+				 {"actual_delivery_at", type datetime},
+				 {"shipment_status", type text},
+				 {"origin_city", type text},
+				 {"destination_city", type text},
+				 {"distance_km", type number},
+				 {"weight_kg", type number},
+				 {"shipping_cost", Currency.Type},
+				 {"is_late", Int64.Type},
+				 {"dispatch_date_key", Int64.Type},
+				 {"planned_delivery_date_key", Int64.Type},
+				 {"actual_delivery_date_key", Int64.Type}
+				})
+

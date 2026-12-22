@@ -1,0 +1,9 @@
+test_secondary_limit_with_retry_after (test_github.GitHubTests.test_secondary_limit_with_retry_after) ... ok
+test_server_wait_above_budget_stops (test_github.GitHubTests.test_server_wait_above_budget_stops) ... ok
+test_transient_retry (test_github.GitHubTests.test_transient_retry) ... ok
+test_unauthorized_not_retried_or_leaked (test_github.GitHubTests.test_unauthorized_not_retried_or_leaked) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

@@ -1,0 +1,82 @@
+table fact_incident
+	lineageTag: c4ce388a-94f3-5ff0-b52a-26fa4e956956
+
+	column incident_id
+		dataType: string
+		lineageTag: e9314cc2-2434-5645-b48e-e55692fb279e
+		summarizeBy: none
+		sourceColumn: incident_id
+
+	column shipment_id
+		dataType: string
+		lineageTag: d7cdde80-6a44-5ee2-9f1b-b30b16a702ba
+		summarizeBy: none
+		sourceColumn: shipment_id
+
+	column carrier_id
+		dataType: string
+		lineageTag: 72c9969b-bd49-53f2-a8f2-ff3ab560af02
+		summarizeBy: none
+		sourceColumn: carrier_id
+
+	column client_id
+		dataType: string
+		lineageTag: 53a2036c-f17c-5c9e-b448-5357360a2462
+		summarizeBy: none
+		sourceColumn: client_id
+
+	column incident_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 8722edd2-b6b6-5f80-aa7a-725ac72537b7
+		summarizeBy: none
+		sourceColumn: incident_at
+
+	column incident_type
+		dataType: string
+		lineageTag: 3286456b-f912-5c54-924b-8d8fa061bda9
+		summarizeBy: none
+		sourceColumn: incident_type
+
+	column severity
+		dataType: string
+		lineageTag: b4dee51c-f98e-5b63-99c2-76284a162d50
+		summarizeBy: none
+		sourceColumn: severity
+
+	column incident_status
+		dataType: string
+		lineageTag: cdf0c430-2827-5d0e-b60a-53d44a0ec07a
+		summarizeBy: none
+		sourceColumn: incident_status
+
+	column resolved_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 6d4ed5f8-ab88-5a9b-aee5-5f290fca5ecc
+		summarizeBy: none
+		sourceColumn: resolved_at
+
+	column incident_date_key
+		dataType: int64
+		isHidden
+		lineageTag: 77449546-3938-55aa-83d6-dddb980c8feb
+		summarizeBy: none
+		sourceColumn: incident_date_key
+
+	partition fact_incident = m
+		mode: import
+		source =
+				fxReadCsv("fact_incident.csv", {
+				 {"incident_id", type text},
+				 {"shipment_id", type text},
+				 {"carrier_id", type text},
+				 {"client_id", type text},
+				 {"incident_at", type datetime},
+				 {"incident_type", type text},
+				 {"severity", type text},
+				 {"incident_status", type text},
+				 {"resolved_at", type datetime},
+				 {"incident_date_key", Int64.Type}
+				})
+

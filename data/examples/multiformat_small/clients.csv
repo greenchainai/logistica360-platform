@@ -1,0 +1,3 @@
+client_id,client_name,tax_id,client_segment,city,province,postal_code,country,registration_date,is_active,created_at,updated_at
+CLI-00126,Cliente Sintético 00126 SL,SYN-00000126,MINORISTA,Bilbao,Bizkaia,48001,ES,2025-01-01,True,2025-01-01T00:00:00,2025-01-01T00:00:00
+CLI-00627,Cliente Sintético 00627 SL,SYN-00000627,PYME,Bilbao,Bizkaia,48001,ES,2025-01-01,True,2025-01-01T00:00:00,2025-01-01T00:00:00

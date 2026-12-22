@@ -1,0 +1,103 @@
+table Medidas
+	lineageTag: 0a2f11b8-bd11-4325-aa39-32fc23a2c5ea
+
+	measure Clientes = COUNTROWS(dim_client)
+		formatString: #,0
+		lineageTag: 478c7908-7e5f-51c8-9b7b-7a07d43b0aeb
+
+	measure 'Pedidos con líneas válidas' = DISTINCTCOUNT(fact_order_line[order_id])
+		formatString: #,0
+		lineageTag: f01d3283-ee35-5faa-aaa1-c7ba1448b940
+
+	measure 'Líneas válidas' = COUNTROWS(fact_order_line)
+		formatString: #,0
+		lineageTag: 5556a46e-3070-530f-9b0c-551950a348f1
+
+	measure 'Importe de pedidos' = SUM(fact_order_line[line_amount])
+		formatString: #,0.00 €
+		lineageTag: 3fb1bbd4-900b-5081-a7c0-90c19bd5c9ec
+
+	measure Unidades = SUM(fact_order_line[quantity])
+		formatString: #,0
+		lineageTag: 0e86a95d-1927-5a27-a075-2cd1b556b91f
+
+	measure Expediciones = COUNTROWS(fact_shipment)
+		formatString: #,0
+		lineageTag: 0cfae876-6ba9-5e60-9406-280e8d47f7bd
+
+	measure 'Coste de transporte' = SUM(fact_shipment[shipping_cost])
+		formatString: #,0.00 €
+		lineageTag: 94a9aa1e-4830-5ecf-bc2e-7e1fe09fa4a4
+
+	measure Entregadas =
+			COUNTROWS(FILTER(fact_shipment,
+			 NOT ISBLANK(fact_shipment[actual_delivery_at])))
+		formatString: #,0
+		lineageTag: f9eea706-886b-548e-b996-0a39ac1207d2
+
+	measure 'Entregadas a tiempo' =
+			COUNTROWS(FILTER(fact_shipment,
+			 NOT ISBLANK(fact_shipment[actual_delivery_at]) && fact_shipment[is_late] = 0))
+		formatString: #,0
+		lineageTag: cc106c5f-5ced-5532-b2f3-1687607ebc01
+
+	measure 'Entregadas tarde' =
+			COUNTROWS(FILTER(fact_shipment,
+			 NOT ISBLANK(fact_shipment[actual_delivery_at]) && fact_shipment[is_late] = 1))
+		formatString: #,0
+		lineageTag: 01b569eb-94a9-520e-9d36-67352e51922a
+
+	measure Pendientes = COUNTROWS(FILTER(fact_shipment, ISBLANK(fact_shipment[actual_delivery_at])))
+		formatString: #,0
+		lineageTag: ae369333-6421-5fc8-8cc5-3f5a1c8c5fab
+
+	measure 'Porcentaje a tiempo' = DIVIDE([Entregadas a tiempo], [Entregadas])
+		formatString: 0.00%
+		lineageTag: 7bd5ed52-1bd6-5d3e-82aa-2409bf098f34
+
+	measure Incidencias = COUNTROWS(fact_incident)
+		formatString: #,0
+		lineageTag: 306ba686-1baf-5b15-bc83-caeb9e8d3ccd
+
+	measure 'Pendientes puntuadas' = COUNTROWS(fact_risk_current)
+		formatString: #,0
+		lineageTag: e6edfa8a-7499-5da4-8bd6-0f777c08f4ff
+
+	measure 'Alertas de riesgo' = CALCULATE(COUNTROWS(fact_risk_current), fact_risk_current[is_high_risk] = 1)
+		formatString: #,0
+		lineageTag: d470ff74-80dc-5f4e-8237-341abbe46d73
+
+	measure 'Proporción de alertas' = DIVIDE([Alertas de riesgo], [Pendientes puntuadas])
+		formatString: 0.00%
+		lineageTag: 9542c045-da9a-5881-8bc2-f8912ebedc65
+
+	measure 'Riesgo medio estimado' = AVERAGE(fact_risk_current[late_probability])
+		formatString: 0.00%
+		lineageTag: 2245f230-f1eb-56aa-b6b5-35a7f7e4e256
+
+	measure 'Últimas actividades con fallo' = CALCULATE(COUNTROWS(control_latest), control_latest[status] = "FAILED")
+		formatString: #,0
+		lineageTag: fc42dc2e-353f-58be-a7cc-f50114729fc4
+
+	measure 'Rechazos del último estado' = SUM(data_health[rows_rejected])
+		formatString: #,0
+		lineageTag: 6ca54efd-1672-5336-a405-13afdaadf7d5
+
+	measure 'Actividades registradas' = COUNTROWS(control_latest)
+		formatString: #,0
+		lineageTag: 46a44f1d-eda9-423f-9adc-34a53362eeb7
+
+	measure 'Filas escritas último estado' = SUM(control_latest[rows_written])
+		formatString: #,0
+		lineageTag: 3ff54ef1-3fa8-4e9c-ab21-a1d2c98154b1
+
+	column _aux
+		dataType: int64
+		isHidden
+		lineageTag: a12934a1-1364-4fe0-828f-fb9c3b2529e6
+		sourceColumn: _aux
+
+	partition Medidas = m
+		mode: import
+		source = #table(type table [_aux=Int64.Type], {{0}})
+

@@ -1,0 +1,27 @@
+{
+  "publications": [
+    "data/raw/initial",
+    "data/raw/daily/2026-10-11/export_001",
+    "data/raw/daily/2026-10-12/export_001",
+    "data/raw/daily/2026-10-13/export_001",
+    "data/raw/daily/2026-10-14/export_001",
+    "data/raw/daily/2026-10-15/export_001",
+    "data/raw/daily/2026-10-16/export_001",
+    "data/raw/daily/2026-10-17/export_001",
+    "data/raw/daily/2026-10-18/export_001",
+    "data/raw/daily/2026-10-19/export_001",
+    "data/raw/daily/2026-10-20/export_001",
+    "data/raw/scenarios/dispatch_2026-10-21/export_001"
+  ],
+  "source_files": {
+    "csv": 48,
+    "json_api_pages": 16,
+    "jsonl": 12
+  },
+  "rows": {
+    "shipments": 14543,
+    "incidents": 1963
+  },
+  "canonical_projection_equals_csv": true,
+  "integrity": "PASS"
+}

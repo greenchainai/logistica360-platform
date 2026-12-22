@@ -1,0 +1,56 @@
+{
+  "version": "multiformat.v1",
+  "scope": "transport projection; business normalization reuses data_contract.json",
+  "formats": {
+    "csv_v1": {
+      "entities": [
+        "clients",
+        "carriers",
+        "orders",
+        "order_lines"
+      ]
+    },
+    "json_api_v1": {
+      "entity": "shipments",
+      "envelope_version": "shipment.api.v1",
+      "paths": {
+        "shipment_id": "shipment_id",
+        "order_id": "order_id",
+        "carrier_id": "carrier_id",
+        "origin_city": "route.origin.city",
+        "origin_province": "route.origin.province",
+        "destination_city": "route.destination.city",
+        "destination_province": "route.destination.province",
+        "dispatch_at": "schedule.dispatch_at",
+        "planned_delivery_at": "schedule.planned_delivery_at",
+        "actual_delivery_at": "schedule.actual_delivery_at",
+        "shipment_status": "shipment_status",
+        "distance_km": "route.distance_km",
+        "weight_kg": "cargo.weight_kg",
+        "shipping_cost": "charges.shipping_cost",
+        "created_at": "created_at",
+        "updated_at": "updated_at"
+      }
+    },
+    "jsonl_v1": {
+      "entity": "incidents",
+      "envelope_version": "incident.event.v1",
+      "event_type": "incident.upsert",
+      "paths": {
+        "incident_id": "payload.incident_id",
+        "shipment_id": "payload.shipment_id",
+        "incident_at": "payload.incident_at",
+        "incident_type": "payload.incident_type",
+        "severity": "payload.severity",
+        "incident_status": "payload.incident_status",
+        "description": "payload.details.description",
+        "resolved_at": "payload.resolved_at",
+        "created_at": "payload.created_at",
+        "updated_at": "payload.updated_at"
+      }
+    }
+  },
+  "timezone": "Europe/Madrid, naive timestamps inherited from the synthetic CSV contract; offsets require a separate adapter",
+  "unknown_fields": "Retained in Landing; excluded from the contracted business projection",
+  "pagination": "Only immutable manifest-listed sibling files; no remote URL following"
+}

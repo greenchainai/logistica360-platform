@@ -1,0 +1,13 @@
+{
+  "dim_client": "SELECT * FROM gold_dim_client",
+  "dim_carrier": "SELECT * FROM gold_dim_carrier",
+  "dim_product": "SELECT * FROM gold_dim_product",
+  "dim_date": "SELECT * FROM gold_dim_date",
+  "fact_order_line": "SELECT * FROM gold_fact_order_line",
+  "fact_shipment": "SELECT * FROM gold_fact_shipment",
+  "fact_incident": "SELECT * FROM gold_fact_incident",
+  "fact_risk_current": "WITH chosen AS (SELECT *, ROW_NUMBER() OVER (PARTITION BY shipment_id ORDER BY feature_as_of DESC,scored_at DESC,prediction_id DESC) rn FROM gold_shipment_predictions WHERE model_version=?) SELECT p.prediction_id,p.shipment_id,s.order_id,s.client_id,s.carrier_id,s.dispatch_date_key,s.destination_city,p.model_version,p.feature_version,p.feature_as_of,p.scored_at,p.late_probability,p.decision_threshold,p.is_high_risk FROM chosen p JOIN gold_fact_shipment s ON p.shipment_id=s.shipment_id WHERE rn=1 AND s.actual_delivery_at IS NULL AND s.dispatch_at IS NOT NULL ORDER BY p.shipment_id",
+  "audit_attempts": "SELECT event_id,run_id,batch_id,layer,entity,status,started_at,finished_at,rows_received,rows_rejected,rows_deduplicated,rows_inserted,rows_updated,rows_metadata_updated,rows_unchanged,rows_stale,rows_written,rows_target_total,delta_version,error_code FROM control_load_audit WHERE status <> 'RUNNING' ORDER BY started_at,event_id",
+  "control_latest": "SELECT layer,entity,status,batch_id,run_id,started_at,finished_at,rows_received,rows_rejected,rows_inserted,rows_updated,rows_metadata_updated,rows_written,rows_target_total FROM (SELECT *,ROW_NUMBER() OVER (PARTITION BY layer,entity ORDER BY started_at DESC,finished_at DESC,event_id DESC) rn FROM control_load_audit WHERE status <> 'RUNNING') WHERE rn=1",
+  "data_health": "SELECT layer,entity,health_status,evaluated_at,rows_received,rows_rejected,rows_target_total FROM control_data_health ORDER BY layer,entity"
+}

@@ -1,0 +1,42 @@
+{
+  "package_version": "1.0.1",
+  "required_files": "PASS",
+  "project_path_references": "PASS",
+  "status": "PASS",
+  "pbir_files_schema_checked": 36,
+  "issues": [],
+  "semantic_model": {
+    "tables": 12,
+    "measures": 21,
+    "relationships": 12,
+    "reference_checks": "PASS"
+  },
+  "data": {
+    "status": "PASS",
+    "tables": 11,
+    "relationships": 12,
+    "computed": {
+      "clients": 1050,
+      "orders": 10999,
+      "order_lines": 27572,
+      "shipments": 13215,
+      "delivered": 12483,
+      "on_time": 8385,
+      "late": 4098,
+      "pending": 732,
+      "incidents": 1939,
+      "order_amount_eur": "27759319.70",
+      "risk_rows": 732,
+      "risk_alerts": 482,
+      "on_time_pct": 67.17135304013459
+    },
+    "scope": "CSV and arithmetic; M/DAX require Power BI engine"
+  },
+  "desktop_validation": "PENDING: Power Query, DAX, visual rendering and Save As PBIX have not been executed",
+  "windows_launcher_validation": "Not executed on Windows",
+  "comparison_to_v1_0": {
+    "data_model_visuals": "unchanged byte for byte",
+    "new_required_file": "LOGISTICA360.Report/definition/version.json",
+    "desktop_open_test": "pending"
+  }
+}

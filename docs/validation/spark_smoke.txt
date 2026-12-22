@@ -1,0 +1,39 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+26/12/13 20:53:31 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 20:53:32 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: bd:83:93:d2:7f:37:1b:8f
+
+
+                                                                                
+BRONZE clients
+BRONZE carriers
+BRONZE orders
+BRONZE order_lines
+BRONZE shipments
+BRONZE incidents
+
+
+                                                                                
+SILVER clients
+SILVER carriers
+SILVER orders
+SILVER order_lines
+SILVER shipments
+SILVER incidents
+GOLD dim_client
+GOLD dim_carrier
+GOLD dim_product
+GOLD dim_date
+GOLD fact_order_line
+GOLD fact_shipment
+GOLD fact_incident
+INCREMENTAL_EQUALS_FULL dim_client
+INCREMENTAL_EQUALS_FULL dim_carrier
+INCREMENTAL_EQUALS_FULL dim_product
+INCREMENTAL_EQUALS_FULL dim_date
+INCREMENTAL_EQUALS_FULL fact_order_line
+INCREMENTAL_EQUALS_FULL fact_shipment
+INCREMENTAL_EQUALS_FULL fact_incident
+{"backend": "Local Spark 4.0.1 + Delta 4.0.0; NOT Microsoft Fabric", "fixture_rows": {"orders": 2, "clients": 2, "carriers": 3, "order_lines": 8, "shipments": 3, "incidents": 1}, "silver_counts": {"clients": 2, "carriers": 3, "orders": 2, "order_lines": 8, "shipments": 3, "incidents": 1}, "incremental_parent_change_equals_full": true, "pre_silver_plan_reused_after_commit": true, "gold_tables": ["dim_client", "dim_carrier", "dim_product", "dim_date", "fact_order_line", "fact_shipment", "fact_incident"], "max_driver_rows_control_limit": 1, "seconds": 411.60655939200024, "status": "PASS"}

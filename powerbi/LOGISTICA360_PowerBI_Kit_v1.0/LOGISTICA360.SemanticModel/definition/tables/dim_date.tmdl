@@ -1,0 +1,68 @@
+table dim_date
+	lineageTag: 74c01abf-b17c-5ac2-b1c0-b2b5cbd9ee79
+
+	column date_key
+		dataType: int64
+		isHidden
+		lineageTag: fa24cac0-467f-54ab-95e4-30dddbca753e
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-MM-dd
+		lineageTag: 85983b9c-d53a-507f-ac64-9bc8a7aec199
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year
+		dataType: int64
+		lineageTag: 8e1ff00c-275a-56b5-a026-d09189d3f95d
+		summarizeBy: none
+		sourceColumn: year
+
+	column month
+		dataType: int64
+		lineageTag: 71fb639a-c9f4-5f5e-8102-1e7815855018
+		summarizeBy: none
+		sourceColumn: month
+
+	column day
+		dataType: int64
+		lineageTag: 52c3c24f-4ca9-5950-b09c-23a4da2e48ad
+		summarizeBy: none
+		sourceColumn: day
+
+	column weekday
+		dataType: int64
+		lineageTag: 55a106ab-6117-5575-8c80-81a76bb9d4b2
+		summarizeBy: none
+		sourceColumn: weekday
+
+	column Año-mes = FORMAT(dim_date[date], "yyyy-MM")
+		dataType: string
+		lineageTag: 352dda0f-959d-4685-817f-73c887a3347f
+		summarizeBy: none
+		sortByColumn: 'Orden mes'
+
+	column 'Orden mes' = dim_date[year] * 100 + dim_date[month]
+		dataType: int64
+		isHidden
+		lineageTag: 5978d0d8-0a94-4187-9712-95002ced5f5b
+		summarizeBy: none
+
+	partition dim_date = m
+		mode: import
+		source =
+				fxReadCsv("dim_date.csv", {
+				 {"date_key", Int64.Type},
+				 {"date", type date},
+				 {"year", Int64.Type},
+				 {"month", Int64.Type},
+				 {"day", Int64.Type},
+				 {"weekday", Int64.Type}
+				})
+

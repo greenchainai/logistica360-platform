@@ -1,0 +1,18 @@
+expression pDataFolder = "D:\dev\IAWorkspace\del_dato_a_la_inteligencia\LOGISTICA360_Informe_PBIP_v1.0.1\LOGISTICA360_Informe_PBIP_v1.0.1\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 3fd5f181-d3d4-4338-9b5f-3992ac6d5310
+
+	annotation PBI_ResultType = Text
+
+expression fxReadCsv = ```
+		(FileName as text, ColumnTypes as list) as table =>
+		let
+		 Source = Csv.Document(File.Contents(pDataFolder & "\" & FileName),
+		  [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+		 Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+		 Nulls = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+		 Typed = Table.TransformColumnTypes(Nulls, ColumnTypes, "en-US")
+		in Typed
+		
+		```
+	lineageTag: 1b8c59b3-95ce-464c-a488-99d1eb38eb04
+

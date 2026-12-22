@@ -1,0 +1,206 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "v028",
+  "position": {
+    "x": 20,
+    "y": 300,
+    "z": 7000,
+    "height": 185,
+    "width": 770,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_latest"
+                    }
+                  },
+                  "Property": "layer"
+                }
+              },
+              "queryRef": "control_latest.layer",
+              "nativeQueryRef": "layer"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_latest"
+                    }
+                  },
+                  "Property": "entity"
+                }
+              },
+              "queryRef": "control_latest.entity",
+              "nativeQueryRef": "entity"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_latest"
+                    }
+                  },
+                  "Property": "status"
+                }
+              },
+              "queryRef": "control_latest.status",
+              "nativeQueryRef": "status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_latest"
+                    }
+                  },
+                  "Property": "finished_at"
+                }
+              },
+              "queryRef": "control_latest.finished_at",
+              "nativeQueryRef": "finished_at"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_latest"
+                    }
+                  },
+                  "Property": "rows_inserted"
+                }
+              },
+              "queryRef": "control_latest.rows_inserted",
+              "nativeQueryRef": "rows_inserted"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_latest"
+                    }
+                  },
+                  "Property": "rows_updated"
+                }
+              },
+              "queryRef": "control_latest.rows_updated",
+              "nativeQueryRef": "rows_updated"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_latest"
+                    }
+                  },
+                  "Property": "rows_metadata_updated"
+                }
+              },
+              "queryRef": "control_latest.rows_metadata_updated",
+              "nativeQueryRef": "rows_metadata_updated"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_latest"
+                    }
+                  },
+                  "Property": "rows_written"
+                }
+              },
+              "queryRef": "control_latest.rows_written",
+              "nativeQueryRef": "rows_written"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Último estado por actividad'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#13374B'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

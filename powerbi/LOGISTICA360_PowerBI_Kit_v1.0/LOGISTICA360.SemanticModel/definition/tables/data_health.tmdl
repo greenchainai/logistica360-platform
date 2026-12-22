@@ -1,0 +1,59 @@
+table data_health
+	lineageTag: 0839f01b-883e-5a77-8da6-9e6c7798b8e1
+
+	column layer
+		dataType: string
+		lineageTag: 07fa8f33-7812-5832-b9e7-f683ebfd0d05
+		summarizeBy: none
+		sourceColumn: layer
+
+	column entity
+		dataType: string
+		lineageTag: da973162-69a9-5b94-86f9-49f0b68c514e
+		summarizeBy: none
+		sourceColumn: entity
+
+	column health_status
+		dataType: string
+		lineageTag: 9640a1f2-2009-5670-8177-591c6e58914f
+		summarizeBy: none
+		sourceColumn: health_status
+
+	column evaluated_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: af2e6bf1-e014-5433-90f8-94190113271a
+		summarizeBy: none
+		sourceColumn: evaluated_at
+
+	column rows_received
+		dataType: int64
+		lineageTag: 707a8236-890d-5c67-a656-1132b055e685
+		summarizeBy: none
+		sourceColumn: rows_received
+
+	column rows_rejected
+		dataType: int64
+		lineageTag: 8543eab8-9dab-5c64-9dd6-78658174c472
+		summarizeBy: none
+		sourceColumn: rows_rejected
+
+	column rows_target_total
+		dataType: int64
+		lineageTag: 54592daa-4fed-5f3f-bcff-008fbdef3fc6
+		summarizeBy: none
+		sourceColumn: rows_target_total
+
+	partition data_health = m
+		mode: import
+		source =
+				let Source = fxReadCsv("data_health.csv", {
+				 {"layer", type text},
+				 {"entity", type text},
+				 {"health_status", type text},
+				 {"evaluated_at", type datetimezone},
+				 {"rows_received", Int64.Type},
+				 {"rows_rejected", Int64.Type},
+				 {"rows_target_total", Int64.Type}
+				}) in Table.TransformColumns(Source, {{"evaluated_at", DateTimeZone.RemoveZone, type datetime}})
+

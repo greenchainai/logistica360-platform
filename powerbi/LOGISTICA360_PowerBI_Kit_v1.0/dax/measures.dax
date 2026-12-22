@@ -1,0 +1,47 @@
+-- Crear cada definición como medida independiente.
+Clientes = COUNTROWS(dim_client)
+
+Pedidos con líneas válidas = DISTINCTCOUNT(fact_order_line[order_id])
+
+Líneas válidas = COUNTROWS(fact_order_line)
+
+Importe de pedidos = SUM(fact_order_line[line_amount])
+
+Unidades = SUM(fact_order_line[quantity])
+
+Expediciones = COUNTROWS(fact_shipment)
+
+Coste de transporte = SUM(fact_shipment[shipping_cost])
+
+Entregadas =
+COUNTROWS(FILTER(fact_shipment,
+ NOT ISBLANK(fact_shipment[actual_delivery_at])))
+
+Entregadas a tiempo =
+COUNTROWS(FILTER(fact_shipment,
+ NOT ISBLANK(fact_shipment[actual_delivery_at]) && fact_shipment[is_late] = 0))
+
+Entregadas tarde =
+COUNTROWS(FILTER(fact_shipment,
+ NOT ISBLANK(fact_shipment[actual_delivery_at]) && fact_shipment[is_late] = 1))
+
+Pendientes =
+COUNTROWS(FILTER(fact_shipment, ISBLANK(fact_shipment[actual_delivery_at])))
+
+Porcentaje a tiempo = DIVIDE([Entregadas a tiempo], [Entregadas])
+
+Incidencias = COUNTROWS(fact_incident)
+
+Pendientes puntuadas = COUNTROWS(fact_risk_current)
+
+Alertas de riesgo =
+CALCULATE(COUNTROWS(fact_risk_current), fact_risk_current[is_high_risk] = 1)
+
+Proporción de alertas = DIVIDE([Alertas de riesgo], [Pendientes puntuadas])
+
+Riesgo medio estimado = AVERAGE(fact_risk_current[late_probability])
+
+Últimas actividades con fallo =
+CALCULATE(COUNTROWS(control_latest), control_latest[status] = "FAILED")
+
+Rechazos del último estado = SUM(data_health[rows_rejected])

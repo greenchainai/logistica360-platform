@@ -1,0 +1,113 @@
+table fact_risk_current
+	lineageTag: 8b74efda-20e2-5d3d-a6a2-dd2e46f33ed1
+
+	column prediction_id
+		dataType: string
+		isHidden
+		lineageTag: 9059ed21-b5c6-5623-acf6-1515d0cded09
+		summarizeBy: none
+		sourceColumn: prediction_id
+
+	column shipment_id
+		dataType: string
+		lineageTag: d19aedb8-abf9-522f-9285-d0696c0a0d5e
+		summarizeBy: none
+		sourceColumn: shipment_id
+
+	column order_id
+		dataType: string
+		lineageTag: d85676a3-d20d-53a8-98c1-8ec8b7d25d73
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column client_id
+		dataType: string
+		lineageTag: dd843ff5-0939-5d50-a7da-b1a049ff5939
+		summarizeBy: none
+		sourceColumn: client_id
+
+	column carrier_id
+		dataType: string
+		lineageTag: 11b0821d-1be5-5a8d-882e-1cb041cb7414
+		summarizeBy: none
+		sourceColumn: carrier_id
+
+	column dispatch_date_key
+		dataType: int64
+		isHidden
+		lineageTag: f9e995ec-004f-5a4b-b672-9b187083c931
+		summarizeBy: none
+		sourceColumn: dispatch_date_key
+
+	column destination_city
+		dataType: string
+		lineageTag: 907d08a9-f881-5c22-a006-f6a8c273f430
+		summarizeBy: none
+		sourceColumn: destination_city
+
+	column model_version
+		dataType: string
+		lineageTag: fcab3aed-d4b5-5214-86bf-ded62641dc35
+		summarizeBy: none
+		sourceColumn: model_version
+
+	column feature_version
+		dataType: string
+		lineageTag: afa2f8bb-7030-5d7b-af49-100f69044af7
+		summarizeBy: none
+		sourceColumn: feature_version
+
+	column feature_as_of
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 75e2ff22-e0df-58ce-84bf-83e8fea5199f
+		summarizeBy: none
+		sourceColumn: feature_as_of
+
+	column scored_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: d91d5e98-435d-5a26-a907-5852f972720c
+		summarizeBy: none
+		sourceColumn: scored_at
+
+	column late_probability
+		dataType: double
+		formatString: 0.00%
+		lineageTag: a28870ef-989a-58ed-94dd-f16fb81333d2
+		summarizeBy: none
+		sourceColumn: late_probability
+
+	column decision_threshold
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 2319d099-2b63-556a-a258-afc354dd0cc8
+		summarizeBy: none
+		sourceColumn: decision_threshold
+
+	column is_high_risk
+		dataType: int64
+		lineageTag: 5ae57c61-229d-58fd-ada1-36cbc19d8f6b
+		summarizeBy: none
+		sourceColumn: is_high_risk
+
+	partition fact_risk_current = m
+		mode: import
+		source =
+				let Source = fxReadCsv("fact_risk_current.csv", {
+				 {"prediction_id", type text},
+				 {"shipment_id", type text},
+				 {"order_id", type text},
+				 {"client_id", type text},
+				 {"carrier_id", type text},
+				 {"dispatch_date_key", Int64.Type},
+				 {"destination_city", type text},
+				 {"model_version", type text},
+				 {"feature_version", type text},
+				 {"feature_as_of", type datetimezone},
+				 {"scored_at", type datetimezone},
+				 {"late_probability", type number},
+				 {"decision_threshold", type number},
+				 {"is_high_risk", Int64.Type}
+				}) in Table.TransformColumns(Source, {{"feature_as_of", DateTimeZone.RemoveZone, type datetime}, {"scored_at", DateTimeZone.RemoveZone, type datetime}})
+

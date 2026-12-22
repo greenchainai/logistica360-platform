@@ -1,0 +1,32 @@
+{
+  "source_mode": "github",
+  "github_owner": "TU_USUARIO",
+  "github_repo": "logistica360-data",
+  "github_ref": "main",
+  "key_vault_url": "https://TU-KEYVAULT.vault.azure.net/",
+  "github_secret_name": "github-logistica360-read-token",
+  "landing_root": "/lakehouse/default/Files/logistica360/landing",
+  "max_driver_rows": 50000,
+  "export_paths": [
+    "data/raw/initial",
+    "data/raw/daily/2026-10-11/export_001",
+    "data/raw/daily/2026-10-12/export_001",
+    "data/raw/daily/2026-10-13/export_001",
+    "data/raw/daily/2026-10-14/export_001",
+    "data/raw/daily/2026-10-15/export_001",
+    "data/raw/daily/2026-10-16/export_001",
+    "data/raw/daily/2026-10-17/export_001",
+    "data/raw/daily/2026-10-18/export_001",
+    "data/raw/daily/2026-10-19/export_001",
+    "data/raw/daily/2026-10-20/export_001"
+  ],
+  "environment": "dev",
+  "code_version": "2.1.0",
+  "release_version": "2.1.0",
+  "hash_contract_version": "content_v2",
+  "calendar_start": "2025-10-10",
+  "calendar_end": "2026-10-25",
+  "single_writer_ack": true,
+  "max_ml_rows": 50000,
+  "gold_mode": "incremental"
+}

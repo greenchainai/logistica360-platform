@@ -1,0 +1,4 @@
+carrier_id,carrier_name,transport_type,service_level,country,is_active,created_at,updated_at
+CAR-015,Transportista Sintético 015,ROAD,EXPRESS,ES,True,2025-01-01T00:00:00,2025-01-01T00:00:00
+CAR-020,Transportista Sintético 020,ROAD,STANDARD,ES,True,2025-01-01T00:00:00,2025-01-01T00:00:00
+CAR-025,Transportista Sintético 025,ROAD,STANDARD,ES,True,2025-01-01T00:00:00,2025-01-01T00:00:00

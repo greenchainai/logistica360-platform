@@ -1,0 +1,126 @@
+{
+  "version": "2.0.0",
+  "review_date": "2026-12-13",
+  "python_syntax_files": 54,
+  "notebooks": 29,
+  "notebook_python_ast_equivalence": "PASS",
+  "raw_csv_unchanged": 66,
+  "generator_reproduction_csv_byte_matches": 66,
+  "local_tests": "19 core + 6 CPU ML + 4 HTTP mock tests passed in recorded runs; Spark tests run separately",
+  "spark_integration_tests": "3 passed on local Spark 4.0.1 / Delta 4.0.0",
+  "pytorch": {
+    "torch": "2.9.1+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  },
+  "pytorch_model_parameters": 273,
+  "pytorch_test_metrics": {
+    "rows": 2120,
+    "late": 701,
+    "roc_auc": 0.6364008327980063,
+    "average_precision": 0.431619463708932,
+    "brier": 0.21225106716156006,
+    "precision": 0.3932411674347158,
+    "recall": 0.7303851640513552,
+    "confusion_matrix": [
+      [
+        629,
+        790
+      ],
+      [
+        189,
+        512
+      ]
+    ],
+    "threshold": 0.23999999999999994,
+    "decision_cost": 1357
+  },
+  "inference_initial": {
+    "rows_received": 732,
+    "rows_valid": 732,
+    "rows_rejected": 0,
+    "rows_deduplicated": 0,
+    "rows_written": 732,
+    "rows_target_total": 732,
+    "rows_inserted": 732,
+    "rows_updated": 0,
+    "rows_unchanged": 0,
+    "rows_stale": 0,
+    "rows_deleted": 0,
+    "rows_soft_deleted": 0,
+    "rows_metadata_updated": 0,
+    "delta_version": null,
+    "rows_scored": 732
+  },
+  "inference_replay": {
+    "rows_received": 732,
+    "rows_valid": 732,
+    "rows_rejected": 0,
+    "rows_deduplicated": 0,
+    "rows_written": 0,
+    "rows_target_total": 732,
+    "rows_inserted": 0,
+    "rows_updated": 0,
+    "rows_unchanged": 732,
+    "rows_stale": 0,
+    "rows_deleted": 0,
+    "rows_soft_deleted": 0,
+    "rows_metadata_updated": 0,
+    "delta_version": null,
+    "rows_scored": 732
+  },
+  "real_Fabric_execution": false,
+  "Key_Vault_GitHub_authenticated": false,
+  "CI_cloud_execution": false,
+  "PowerBI_MCP_execution": false,
+  "MLflow_execution": false,
+  "gold_candidate_metrics": {
+    "gold_candidates": 51898,
+    "full_reference_candidate_count": 468942,
+    "gold_candidate_reduction_fraction": 0.8893295972636275
+  },
+  "gold_complete_reference_equivalence": "PASS: 7 tables, all rows and content hashes, local SQLite",
+  "optional_dispatch_scenario_csv": 6,
+  "automated_tests_passed": 32,
+  "source_package": "LOGISTICA360_PLATFORM_v1.zip",
+  "source_package_sha256": "2a39410873b9b7f9fd379c312aa050539dc213c620d8db86a909cbb8c1d03dc5",
+  "optional_scenario_reproduction": "7 files including manifest, byte-exact",
+  "markdown_local_links": "PASS",
+  "python_format": "Black check PASS: 54 files",
+  "spark_end_to_end_smoke": {
+    "backend": "Local Spark 4.0.1 + Delta 4.0.0; NOT Microsoft Fabric",
+    "fixture_rows": {
+      "orders": 2,
+      "clients": 2,
+      "carriers": 3,
+      "order_lines": 8,
+      "shipments": 3,
+      "incidents": 1
+    },
+    "silver_counts": {
+      "clients": 2,
+      "carriers": 3,
+      "orders": 2,
+      "order_lines": 8,
+      "shipments": 3,
+      "incidents": 1
+    },
+    "incremental_parent_change_equals_full": true,
+    "pre_silver_plan_reused_after_commit": true,
+    "gold_tables": [
+      "dim_client",
+      "dim_carrier",
+      "dim_product",
+      "dim_date",
+      "fact_order_line",
+      "fact_shipment",
+      "fact_incident"
+    ],
+    "max_driver_rows_control_limit": 1,
+    "seconds": 411.60655939200024,
+    "status": "PASS"
+  },
+  "package_integrity": "ZIP CRC and SHA-256 per-file inventory checked",
+  "real_service_validation": "Pending; all verified executions were local"
+}

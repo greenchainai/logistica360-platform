@@ -1,0 +1,26 @@
+{
+  "local_backend": "SQLite (not Spark/Delta)",
+  "unit_tests": "7/7 PASS",
+  "python_and_notebook_syntax": "PASS",
+  "csv_manifest_integrity": "66 CSV PASS",
+  "counts": {
+    "silver_clients": 1050,
+    "silver_carriers": 30,
+    "silver_orders": 11000,
+    "silver_order_lines": 27572,
+    "silver_shipments": 13215,
+    "silver_incidents": 1939,
+    "gold_dim_client": 1050,
+    "gold_dim_carrier": 30,
+    "gold_dim_product": 300,
+    "gold_dim_date": 381,
+    "gold_fact_order_line": 27572,
+    "gold_fact_shipment": 13215,
+    "gold_fact_incident": 1939
+  },
+  "quality_rejected_rows": 1,
+  "notebooks": 25,
+  "fabric_execution": "NOT TESTED: requires customer Fabric environment",
+  "key_vault_github_connection": "NOT TESTED: requires configured credentials",
+  "deletion_contract": "No physical deletes; supports is_active transitions"
+}

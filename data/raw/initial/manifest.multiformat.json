@@ -1,0 +1,106 @@
+{
+  "schema_version": "multiformat.v1",
+  "mode": "initial_snapshot",
+  "timezone": "Europe/Madrid",
+  "export_completed_at": "2026-10-10T00:00:00",
+  "files": [
+    {
+      "entity": "clients",
+      "format": "csv_v1",
+      "file": "clients.csv",
+      "rows": 1000,
+      "parts": [
+        {
+          "file": "clients.csv",
+          "rows": 1000,
+          "sha256": "07faeb224f91d9fc8278aecc2d376c28dbff951624c689b892562cb07b869c6a"
+        }
+      ]
+    },
+    {
+      "entity": "orders",
+      "format": "csv_v1",
+      "file": "orders.csv",
+      "rows": 10000,
+      "parts": [
+        {
+          "file": "orders.csv",
+          "rows": 10000,
+          "sha256": "21a85e32f424b8b560db98f2f85e46060e88fb1645c6d0db1edfc379c876170d"
+        }
+      ]
+    },
+    {
+      "entity": "order_lines",
+      "format": "csv_v1",
+      "file": "order_lines.csv",
+      "rows": 25091,
+      "parts": [
+        {
+          "file": "order_lines.csv",
+          "rows": 25091,
+          "sha256": "17ed804a430d2731f9b2e742d0ce4a8c7b452311673b3053040aadd92a6c9d80"
+        }
+      ]
+    },
+    {
+      "entity": "carriers",
+      "format": "csv_v1",
+      "file": "carriers.csv",
+      "rows": 30,
+      "parts": [
+        {
+          "file": "carriers.csv",
+          "rows": 30,
+          "sha256": "d79695317144d3dfdcc2fa4b7902466795121e2fd694f07c522a5841745cc362"
+        }
+      ]
+    },
+    {
+      "entity": "shipments",
+      "format": "json_api_v1",
+      "file": "shipments.page_001.json",
+      "rows": 12036,
+      "parts": [
+        {
+          "file": "shipments.page_001.json",
+          "rows": 3000,
+          "sha256": "ab863509b6c2bde7b34359f788a90fbeea69495dc1e1ad0192c66493aefa812e"
+        },
+        {
+          "file": "shipments.page_002.json",
+          "rows": 3000,
+          "sha256": "9dd34ddcf8f31b52744be65c1f1c243ee2ec911f30bfca0d468b3a10da1f0529"
+        },
+        {
+          "file": "shipments.page_003.json",
+          "rows": 3000,
+          "sha256": "042020572d5ec8f964c1a029a3117d52ea6ebf90a890b137221c658fae0ff6c1"
+        },
+        {
+          "file": "shipments.page_004.json",
+          "rows": 3000,
+          "sha256": "2548780a561acf506d3707e6079765b268260e613dd848e3903905fc33f148fa"
+        },
+        {
+          "file": "shipments.page_005.json",
+          "rows": 36,
+          "sha256": "87acddb7e4a9d245e1e59f448639e3de03520c4d8e37662d45cb81802d03dbcb"
+        }
+      ]
+    },
+    {
+      "entity": "incidents",
+      "format": "jsonl_v1",
+      "file": "incidents.events.jsonl",
+      "rows": 1939,
+      "parts": [
+        {
+          "file": "incidents.events.jsonl",
+          "rows": 1939,
+          "sha256": "754b4e039b4f7928c4804a7f0c7933721367f33f0d83ff9f15aa9db9688a4fc9"
+        }
+      ]
+    }
+  ]
+}

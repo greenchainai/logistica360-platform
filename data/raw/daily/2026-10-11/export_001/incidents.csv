@@ -1,0 +1,4 @@
+incident_id,shipment_id,incident_at,incident_type,severity,incident_status,description,resolved_at,created_at,updated_at
+INC-0000348,SHP-0002201,2026-10-03T22:44:24,BREAKDOWN,HIGH,RESOLVED,Incidencia simulada de transporte,2026-10-10T21:00:00,2026-10-03T22:44:24,2026-10-10T21:00:00
+INC-0000871,SHP-0005317,2026-10-04T10:08:28,TRAFFIC,LOW,RESOLVED,Incidencia simulada de transporte,2026-10-10T21:00:00,2026-10-04T10:08:28,2026-10-10T21:00:00
+INC-0001645,SHP-0010169,2026-10-05T05:05:58,ADDRESS_ISSUE,MEDIUM,RESOLVED,Incidencia simulada de transporte,2026-10-10T21:00:00,2026-10-05T05:05:58,2026-10-10T21:00:00

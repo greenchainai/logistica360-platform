@@ -1,0 +1,67 @@
+{
+  "backend": "SQLite local reference; not Fabric",
+  "seconds": 22.7263291270001,
+  "publications": [
+    {
+      "publication": "data/raw/initial",
+      "seconds": 3.476317533999918
+    },
+    {
+      "publication": "data/raw/daily/2026-10-11/export_001",
+      "seconds": 1.6408698669997648
+    },
+    {
+      "publication": "data/raw/daily/2026-10-12/export_001",
+      "seconds": 1.6613460220000889
+    },
+    {
+      "publication": "data/raw/daily/2026-10-13/export_001",
+      "seconds": 1.6713622770002985
+    },
+    {
+      "publication": "data/raw/daily/2026-10-14/export_001",
+      "seconds": 1.758246212999893
+    },
+    {
+      "publication": "data/raw/daily/2026-10-15/export_001",
+      "seconds": 1.9940446269997665
+    },
+    {
+      "publication": "data/raw/daily/2026-10-16/export_001",
+      "seconds": 1.946360688000368
+    },
+    {
+      "publication": "data/raw/daily/2026-10-17/export_001",
+      "seconds": 2.060250408000229
+    },
+    {
+      "publication": "data/raw/daily/2026-10-18/export_001",
+      "seconds": 2.2328630090000843
+    },
+    {
+      "publication": "data/raw/daily/2026-10-19/export_001",
+      "seconds": 2.1075345879999077
+    },
+    {
+      "publication": "data/raw/daily/2026-10-20/export_001",
+      "seconds": 2.1745214550001037
+    }
+  ],
+  "silver_keys": {
+    "clients": 1050,
+    "carriers": 30,
+    "orders": 11000,
+    "order_lines": 27572,
+    "shipments": 13215,
+    "incidents": 1939
+  },
+  "gold_mode": "incremental",
+  "gold_candidates": 51898,
+  "full_reference_candidate_count": 468942,
+  "gold_candidate_reduction_fraction": 0.8893295972636275,
+  "candidate_count_note": "Complete reference derived from each target count: this dataset has no physical deletes and full Gold keys match Silver. Not a measurement of bytes scanned.",
+  "gold_business_updates": 1858,
+  "gold_inserts": 44487,
+  "samples": 1,
+  "limitation": "Single run in this machine; not a capacity or production benchmark"
+}

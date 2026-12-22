@@ -1,0 +1,33 @@
+[0.001s][warning][perf,memops] Cannot use file /tmp/hsperfdata_agent/28 because it is locked by another process (errno = 11)
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 22:05:38 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/13 22:05:38 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 16:d1:38:5b:f8:ca:71:bc
+test_empty_jsonl_and_nullable_shipments (test_multiformat_spark.FormatSparkTests.test_empty_jsonl_and_nullable_shipments) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 53102), raddr=('127.0.0.1', 35123)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+
+                                                                                
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 36424), raddr=('127.0.0.1', 33011)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_full_json_jsonl_projection_equals_csv (test_multiformat_spark.FormatSparkTests.test_full_json_jsonl_projection_equals_csv) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 53660), raddr=('127.0.0.1', 33669)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+                                                                                
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 33766), raddr=('127.0.0.1', 37173)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 19.087s
+
+OK

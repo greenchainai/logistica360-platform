@@ -1,0 +1,3 @@
+order_id,client_id,order_date,requested_delivery_date,order_status,sales_channel,destination_city,destination_province,destination_postal_code,destination_country,currency,created_at,updated_at
+ORD-0000001,CLI-00627,2026-01-25,2026-01-30,DELIVERED,EDI,Sevilla,Sevilla,41001,ES,EUR,2026-01-25T20:48:30,2026-01-28T12:48:30
+ORD-0000003,CLI-00126,2026-05-10,2026-05-15,DELIVERED,SALES,Sevilla,Sevilla,41001,ES,EUR,2026-05-10T07:32:32,2026-05-15T15:32:32

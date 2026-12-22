@@ -1,0 +1,1 @@
+order_id,client_id,order_date,requested_delivery_date,order_status,sales_channel,destination_city,destination_province,destination_postal_code,destination_country,currency,created_at,updated_at

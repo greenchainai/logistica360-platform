@@ -1,0 +1,94 @@
+{
+  "version": "2.1.0",
+  "review_date": "2026-12-13",
+  "source_package": "LOGISTICA360_PLATFORM_v2.0.0_2026-12-13.zip",
+  "source_package_sha256": "ff24cc749f832c88a396caec22ae6f53caa3233184a2628cc7d35747cb7a5ae5",
+  "previous_csv_byte_identical": 72,
+  "previous_original_manifests_byte_identical": 12,
+  "source_data": {
+    "publications": [
+      "data/raw/initial",
+      "data/raw/daily/2026-10-11/export_001",
+      "data/raw/daily/2026-10-12/export_001",
+      "data/raw/daily/2026-10-13/export_001",
+      "data/raw/daily/2026-10-14/export_001",
+      "data/raw/daily/2026-10-15/export_001",
+      "data/raw/daily/2026-10-16/export_001",
+      "data/raw/daily/2026-10-17/export_001",
+      "data/raw/daily/2026-10-18/export_001",
+      "data/raw/daily/2026-10-19/export_001",
+      "data/raw/daily/2026-10-20/export_001",
+      "data/raw/scenarios/dispatch_2026-10-21/export_001"
+    ],
+    "source_files": {
+      "csv": 48,
+      "json_api_pages": 16,
+      "jsonl": 12
+    },
+    "rows": {
+      "shipments": 14543,
+      "incidents": 1963
+    },
+    "canonical_projection_equals_csv": true,
+    "integrity": "PASS"
+  },
+  "python_syntax_files": 62,
+  "notebooks": 30,
+  "notebook_python_ast_equivalence": "PASS",
+  "local_suite": {
+    "discovered": 43,
+    "passed": 38,
+    "spark_skipped": 5
+  },
+  "spark_suites": {
+    "core_passed": 3,
+    "json_jsonl_passed": 2
+  },
+  "unique_tests_passed": 43,
+  "small_example_execution": "PASS on fresh SQLite database",
+  "csv_vs_mixed_silver_gold": "PASS: all six Silver and seven Gold tables; business columns and content hashes",
+  "repeat_execution": "PASS: all checkpoints skipped",
+  "spark_end_to_end": {
+    "backend": "Local Spark 4.0.1 + Delta 4.0.0; NOT Microsoft Fabric",
+    "source_formats": [
+      "CSV",
+      "JSON",
+      "JSONL"
+    ],
+    "fixture_rows": {
+      "orders": 2,
+      "clients": 2,
+      "carriers": 3,
+      "order_lines": 8,
+      "shipments": 3,
+      "incidents": 1
+    },
+    "silver_counts": {
+      "clients": 2,
+      "carriers": 3,
+      "orders": 2,
+      "order_lines": 8,
+      "shipments": 3,
+      "incidents": 1
+    },
+    "incremental_parent_change_equals_full": true,
+    "pre_silver_plan_reused_after_commit": true,
+    "gold_tables": [
+      "dim_client",
+      "dim_carrier",
+      "dim_product",
+      "dim_date",
+      "fact_order_line",
+      "fact_shipment",
+      "fact_incident"
+    ],
+    "max_driver_rows_control_limit": 1,
+    "seconds": 398.95115877,
+    "status": "PASS"
+  },
+  "pytorch_reference": "Existing v2.0 CPU candidate retained; not retrained for v2.1",
+  "real_Fabric_execution": false,
+  "Key_Vault_GitHub_authenticated": false,
+  "CI_cloud_execution": false,
+  "PowerBI_MCP_execution": false
+}

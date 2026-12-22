@@ -1,0 +1,95 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+26/12/13 20:51:59 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 20:51:59 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 1c:0d:2d:bb:cd:db:cb:52
+test_delta_version_metadata_and_conflict (test_fabric.SparkTests.test_delta_version_metadata_and_conflict) ... 
+
+                                                                                
+
+
+                                                                                
+
+
+                                                                                
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 46372), raddr=('127.0.0.1', 45577)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 36458), raddr=('127.0.0.1', 42961)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 37618), raddr=('127.0.0.1', 38995)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 37872), raddr=('127.0.0.1', 43193)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 58660), raddr=('127.0.0.1', 32889)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_incremental_plan_and_gold_dependency_scopes (test_fabric.SparkTests.test_incremental_plan_and_gold_dependency_scopes) ... <validation-workspace>/work/LOGISTICA360_PLATFORM/scripts/smoke_spark_pipeline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<validation-workspace>/work/LOGISTICA360_PLATFORM/data/raw/initial/clients.csv' mode='r' encoding='UTF-8'>
+  e: list(csv.DictReader((project / f"data/raw/initial/{e}.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<validation-workspace>/work/LOGISTICA360_PLATFORM/scripts/smoke_spark_pipeline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<validation-workspace>/work/LOGISTICA360_PLATFORM/data/raw/initial/carriers.csv' mode='r' encoding='UTF-8'>
+  e: list(csv.DictReader((project / f"data/raw/initial/{e}.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<validation-workspace>/work/LOGISTICA360_PLATFORM/scripts/smoke_spark_pipeline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<validation-workspace>/work/LOGISTICA360_PLATFORM/data/raw/initial/orders.csv' mode='r' encoding='UTF-8'>
+  e: list(csv.DictReader((project / f"data/raw/initial/{e}.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<validation-workspace>/work/LOGISTICA360_PLATFORM/scripts/smoke_spark_pipeline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<validation-workspace>/work/LOGISTICA360_PLATFORM/data/raw/initial/order_lines.csv' mode='r' encoding='UTF-8'>
+  e: list(csv.DictReader((project / f"data/raw/initial/{e}.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<validation-workspace>/work/LOGISTICA360_PLATFORM/scripts/smoke_spark_pipeline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<validation-workspace>/work/LOGISTICA360_PLATFORM/data/raw/initial/shipments.csv' mode='r' encoding='UTF-8'>
+  e: list(csv.DictReader((project / f"data/raw/initial/{e}.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<validation-workspace>/work/LOGISTICA360_PLATFORM/scripts/smoke_spark_pipeline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<validation-workspace>/work/LOGISTICA360_PLATFORM/data/raw/initial/incidents.csv' mode='r' encoding='UTF-8'>
+  e: list(csv.DictReader((project / f"data/raw/initial/{e}.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+
+                                                                                
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 40370), raddr=('127.0.0.1', 46223)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 53390), raddr=('127.0.0.1', 39619)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 46542), raddr=('127.0.0.1', 40915)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 34260), raddr=('127.0.0.1', 35459)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 33498), raddr=('127.0.0.1', 44837)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 54306), raddr=('127.0.0.1', 43359)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 45356), raddr=('127.0.0.1', 38973)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 38314), raddr=('127.0.0.1', 35017)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 38482), raddr=('127.0.0.1', 44335)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 39344), raddr=('127.0.0.1', 41757)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_native_type_conversion (test_fabric.SparkTests.test_native_type_conversion) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 46606), raddr=('127.0.0.1', 45741)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 49776), raddr=('127.0.0.1', 43161)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 82.116s
+
+OK

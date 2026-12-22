@@ -1,0 +1,22 @@
+fxReadCsv("audit_attempts.csv", {
+ {"event_id", type text},
+ {"run_id", type text},
+ {"batch_id", type text},
+ {"layer", type text},
+ {"entity", type text},
+ {"status", type text},
+ {"started_at", type datetimezone},
+ {"finished_at", type datetimezone},
+ {"rows_received", Int64.Type},
+ {"rows_rejected", Int64.Type},
+ {"rows_deduplicated", Int64.Type},
+ {"rows_inserted", Int64.Type},
+ {"rows_updated", Int64.Type},
+ {"rows_metadata_updated", Int64.Type},
+ {"rows_unchanged", Int64.Type},
+ {"rows_stale", Int64.Type},
+ {"rows_written", Int64.Type},
+ {"rows_target_total", Int64.Type},
+ {"delta_version", Int64.Type},
+ {"error_code", type text}
+})

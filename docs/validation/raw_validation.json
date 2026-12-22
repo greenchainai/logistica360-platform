@@ -1,0 +1,151 @@
+{
+  "publications": [
+    {
+      "path": "data/raw/initial",
+      "counts": {
+        "clients": 1000,
+        "carriers": 30,
+        "orders": 10000,
+        "order_lines": 25091,
+        "shipments": 12036,
+        "incidents": 1939
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-11/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 109,
+        "order_lines": 250,
+        "shipments": 134,
+        "incidents": 3
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-12/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 104,
+        "order_lines": 247,
+        "shipments": 124,
+        "incidents": 5
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-13/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 119,
+        "order_lines": 253,
+        "shipments": 139,
+        "incidents": 3
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-14/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 126,
+        "order_lines": 251,
+        "shipments": 147,
+        "incidents": 3
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-15/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 124,
+        "order_lines": 240,
+        "shipments": 152,
+        "incidents": 5
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-16/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 151,
+        "order_lines": 247,
+        "shipments": 181,
+        "incidents": 5
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-17/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 151,
+        "order_lines": 237,
+        "shipments": 180,
+        "incidents": 0
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-18/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 202,
+        "order_lines": 235,
+        "shipments": 232,
+        "incidents": 0
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-19/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 203,
+        "order_lines": 262,
+        "shipments": 236,
+        "incidents": 0
+      }
+    },
+    {
+      "path": "data/raw/daily/2026-10-20/export_001",
+      "counts": {
+        "clients": 6,
+        "carriers": 0,
+        "orders": 206,
+        "order_lines": 260,
+        "shipments": 250,
+        "incidents": 0
+      }
+    }
+  ],
+  "csv_files": 66,
+  "raw_rejected": 1,
+  "exact_duplicates": 1,
+  "errors": [
+    {
+      "file": "data/raw/daily/2026-10-15/export_001/order_lines.csv",
+      "record": 1,
+      "key": [
+        "ORD-0010401",
+        1
+      ],
+      "rules": [
+        "INVALID_RANGE:quantity"
+      ]
+    }
+  ],
+  "final_keys": {
+    "clients": 1050,
+    "carriers": 30,
+    "orders": 11000,
+    "order_lines": 27572,
+    "shipments": 13215,
+    "incidents": 1939
+  },
+  "integrity": "PASS",
+  "quality": "EXPECTED_ANOMALIES"
+}

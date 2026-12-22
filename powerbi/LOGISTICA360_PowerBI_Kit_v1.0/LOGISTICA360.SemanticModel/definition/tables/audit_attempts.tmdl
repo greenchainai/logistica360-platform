@@ -1,0 +1,154 @@
+table audit_attempts
+	lineageTag: 6e6692ca-ed99-5a46-88e7-e2c43e8e4eb9
+
+	column event_id
+		dataType: string
+		isHidden
+		lineageTag: 548601dd-dfeb-5f6b-b641-bbe5dd5668f4
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column run_id
+		dataType: string
+		isHidden
+		lineageTag: 5fa6a924-330f-5090-b023-f6ce2849d5c2
+		summarizeBy: none
+		sourceColumn: run_id
+
+	column batch_id
+		dataType: string
+		isHidden
+		lineageTag: cd0add53-2237-5d2b-a960-b23b696421ed
+		summarizeBy: none
+		sourceColumn: batch_id
+
+	column layer
+		dataType: string
+		lineageTag: 7c254baa-62c1-5773-be45-b20bd433c59e
+		summarizeBy: none
+		sourceColumn: layer
+
+	column entity
+		dataType: string
+		lineageTag: b2b79ff5-0df7-5d28-a4eb-92bc93684c1b
+		summarizeBy: none
+		sourceColumn: entity
+
+	column status
+		dataType: string
+		lineageTag: 9d59b9f7-b35d-5b09-9e93-a5259b2591cf
+		summarizeBy: none
+		sourceColumn: status
+
+	column started_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: fdd92d81-c027-5724-be88-ffda8be90640
+		summarizeBy: none
+		sourceColumn: started_at
+
+	column finished_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 079b7e8d-d4d7-5ae9-9f4a-a66553fec19c
+		summarizeBy: none
+		sourceColumn: finished_at
+
+	column rows_received
+		dataType: int64
+		lineageTag: fe0d2cb6-3b54-54b4-b44d-7792424d9f32
+		summarizeBy: none
+		sourceColumn: rows_received
+
+	column rows_rejected
+		dataType: int64
+		lineageTag: 1231a120-a89c-5602-99cb-37b1ba58c94f
+		summarizeBy: none
+		sourceColumn: rows_rejected
+
+	column rows_deduplicated
+		dataType: int64
+		lineageTag: 30a76531-1c26-5935-9325-2df305c54d22
+		summarizeBy: none
+		sourceColumn: rows_deduplicated
+
+	column rows_inserted
+		dataType: int64
+		lineageTag: 1394c79e-630f-5c60-8841-1315558dc5f4
+		summarizeBy: none
+		sourceColumn: rows_inserted
+
+	column rows_updated
+		dataType: int64
+		lineageTag: 0c43c8db-de85-582c-9865-0e94611d2d76
+		summarizeBy: none
+		sourceColumn: rows_updated
+
+	column rows_metadata_updated
+		dataType: int64
+		lineageTag: fd844784-5db0-54c4-ab48-3581fc17d050
+		summarizeBy: none
+		sourceColumn: rows_metadata_updated
+
+	column rows_unchanged
+		dataType: int64
+		lineageTag: 1eb651e2-833d-57e4-9a84-67930601115c
+		summarizeBy: none
+		sourceColumn: rows_unchanged
+
+	column rows_stale
+		dataType: int64
+		lineageTag: 584d3978-f3fb-5af4-b952-5d3804673cfc
+		summarizeBy: none
+		sourceColumn: rows_stale
+
+	column rows_written
+		dataType: int64
+		lineageTag: d9e538a8-01b5-56a7-80aa-651a9a23e1ae
+		summarizeBy: none
+		sourceColumn: rows_written
+
+	column rows_target_total
+		dataType: int64
+		lineageTag: 8a077efd-85dd-54fd-b627-137aba757ba9
+		summarizeBy: none
+		sourceColumn: rows_target_total
+
+	column delta_version
+		dataType: int64
+		lineageTag: ad10cbca-9465-5c97-8e5c-cc487712f4df
+		summarizeBy: none
+		sourceColumn: delta_version
+
+	column error_code
+		dataType: string
+		lineageTag: 74be2d67-9804-52da-8e07-ce11d89d50f6
+		summarizeBy: none
+		sourceColumn: error_code
+
+	partition audit_attempts = m
+		mode: import
+		source =
+				let Source = fxReadCsv("audit_attempts.csv", {
+				 {"event_id", type text},
+				 {"run_id", type text},
+				 {"batch_id", type text},
+				 {"layer", type text},
+				 {"entity", type text},
+				 {"status", type text},
+				 {"started_at", type datetimezone},
+				 {"finished_at", type datetimezone},
+				 {"rows_received", Int64.Type},
+				 {"rows_rejected", Int64.Type},
+				 {"rows_deduplicated", Int64.Type},
+				 {"rows_inserted", Int64.Type},
+				 {"rows_updated", Int64.Type},
+				 {"rows_metadata_updated", Int64.Type},
+				 {"rows_unchanged", Int64.Type},
+				 {"rows_stale", Int64.Type},
+				 {"rows_written", Int64.Type},
+				 {"rows_target_total", Int64.Type},
+				 {"delta_version", Int64.Type},
+				 {"error_code", type text}
+				}) in Table.TransformColumns(Source, {{"started_at", DateTimeZone.RemoveZone, type datetime}, {"finished_at", DateTimeZone.RemoveZone, type datetime}})
+

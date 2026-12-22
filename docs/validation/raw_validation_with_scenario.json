@@ -1,0 +1,15 @@
+{
+  "csv_files": 72,
+  "raw_rejected": 1,
+  "exact_duplicates": 1,
+  "final_keys": {
+    "clients": 1050,
+    "carriers": 30,
+    "orders": 11000,
+    "order_lines": 27572,
+    "shipments": 13215,
+    "incidents": 1939
+  },
+  "integrity": "PASS",
+  "quality": "EXPECTED_ANOMALIES"
+}

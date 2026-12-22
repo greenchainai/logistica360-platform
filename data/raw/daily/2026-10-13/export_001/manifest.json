@@ -1,0 +1,37 @@
+{
+  "export_completed_at": "2026-10-13T00:00:00",
+  "timezone": "Europe/Madrid",
+  "mode": "delta_upsert",
+  "files": [
+    {
+      "file": "clients.csv",
+      "rows": 6,
+      "sha256": "13bd5121f0a1791e4d40d54119116d1c1720b9fd57b40fcbd532220263c3b10b"
+    },
+    {
+      "file": "orders.csv",
+      "rows": 119,
+      "sha256": "84ffc47c25c8cdb38a5eb63587dc6b7bfd860ab60e4bf8aeaf8ac4dbd41e48a9"
+    },
+    {
+      "file": "order_lines.csv",
+      "rows": 253,
+      "sha256": "4fe7c0307076f6212fa4899c28230b25bfc3502c1f39051f4fb0e6431094ccac"
+    },
+    {
+      "file": "carriers.csv",
+      "rows": 0,
+      "sha256": "9bb858ef9a2082537330689e0dc1848299e43d2cf8744bdda4ca3cfae1b67532"
+    },
+    {
+      "file": "shipments.csv",
+      "rows": 139,
+      "sha256": "b84d689e4341698262aeda8dcdea04bfdf58661a71724f939cf7d934500a117a"
+    },
+    {
+      "file": "incidents.csv",
+      "rows": 3,
+      "sha256": "299ccd64db8165efd8341234093477f56b20fe58a8d421e81fbf7b180d9922be"
+    }
+  ]
+}

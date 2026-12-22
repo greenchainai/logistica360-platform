@@ -1,0 +1,45 @@
+table dim_carrier
+	lineageTag: 2ee519f9-3752-59a3-b433-f936fed4aad5
+
+	column carrier_id
+		dataType: string
+		isKey
+		lineageTag: e2935b9c-cbe2-5ab0-9167-13356d22e4d4
+		summarizeBy: none
+		sourceColumn: carrier_id
+
+	column carrier_name
+		dataType: string
+		lineageTag: bf1097c6-bca1-5431-b16d-071e2d29f721
+		summarizeBy: none
+		sourceColumn: carrier_name
+
+	column service_level
+		dataType: string
+		lineageTag: cb921381-8ec5-53da-b1d9-fc797286bd3f
+		summarizeBy: none
+		sourceColumn: service_level
+
+	column transport_type
+		dataType: string
+		lineageTag: df3c9df7-4c27-5843-929a-682937f80aca
+		summarizeBy: none
+		sourceColumn: transport_type
+
+	column is_active
+		dataType: int64
+		lineageTag: 293d793f-ea9a-5d0e-8158-be1883122619
+		summarizeBy: none
+		sourceColumn: is_active
+
+	partition dim_carrier = m
+		mode: import
+		source =
+				fxReadCsv("dim_carrier.csv", {
+				 {"carrier_id", type text},
+				 {"carrier_name", type text},
+				 {"service_level", type text},
+				 {"transport_type", type text},
+				 {"is_active", Int64.Type}
+				})
+

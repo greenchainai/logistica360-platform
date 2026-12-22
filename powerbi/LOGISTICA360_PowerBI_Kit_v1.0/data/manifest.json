@@ -1,0 +1,222 @@
+{
+  "project_version": "2.1.0",
+  "cut_madrid": "2026-10-21T00:00:00",
+  "data_kind": "synthetic local execution; optional dispatch scenario",
+  "model": "delay_94893ab0def8bf58",
+  "tables": [
+    {
+      "table": "dim_client",
+      "rows": 1050,
+      "columns": [
+        "client_id",
+        "client_name",
+        "client_segment",
+        "city",
+        "province",
+        "country",
+        "is_active"
+      ],
+      "sha256": "ae4941efef9780c464532de0df2d7ce8bd50c41940b7b0bc8dd8dbd4ec45c78b"
+    },
+    {
+      "table": "dim_carrier",
+      "rows": 30,
+      "columns": [
+        "carrier_id",
+        "carrier_name",
+        "service_level",
+        "transport_type",
+        "is_active"
+      ],
+      "sha256": "33166f6a01ca507f7a25610120a5b89e4eaa455f28b724b4746bd9c59ca8e5f7"
+    },
+    {
+      "table": "dim_product",
+      "rows": 300,
+      "columns": [
+        "product_code",
+        "product_description",
+        "product_category"
+      ],
+      "sha256": "e9398ada038e616718921464fdf3f2e628b2abef8ae7a2d03aeceb1c67c07dc8"
+    },
+    {
+      "table": "dim_date",
+      "rows": 381,
+      "columns": [
+        "date_key",
+        "date",
+        "year",
+        "month",
+        "day",
+        "weekday"
+      ],
+      "sha256": "30c352454a6b6c08faa41761e0ef7f28d619ca7cdc9c516c51aa5f7f522e7339"
+    },
+    {
+      "table": "fact_order_line",
+      "rows": 27572,
+      "columns": [
+        "order_id",
+        "line_number",
+        "client_id",
+        "product_code",
+        "order_date",
+        "requested_delivery_date",
+        "order_status",
+        "currency",
+        "quantity",
+        "unit_price",
+        "discount_pct",
+        "line_amount",
+        "total_weight_kg",
+        "order_date_key",
+        "requested_delivery_date_key"
+      ],
+      "sha256": "db654958146e305d9219a0426e337b46feefe706e68dd4452fe7e81fc9c7bda3"
+    },
+    {
+      "table": "fact_shipment",
+      "rows": 13215,
+      "columns": [
+        "shipment_id",
+        "order_id",
+        "client_id",
+        "carrier_id",
+        "dispatch_at",
+        "planned_delivery_at",
+        "actual_delivery_at",
+        "shipment_status",
+        "origin_city",
+        "destination_city",
+        "distance_km",
+        "weight_kg",
+        "shipping_cost",
+        "is_late",
+        "dispatch_date_key",
+        "planned_delivery_date_key",
+        "actual_delivery_date_key"
+      ],
+      "sha256": "5395a4fa8b7ed3adcd0befb4ecfaa0b03b1308ef7fa2407130ca715a4da46849"
+    },
+    {
+      "table": "fact_incident",
+      "rows": 1939,
+      "columns": [
+        "incident_id",
+        "shipment_id",
+        "carrier_id",
+        "client_id",
+        "incident_at",
+        "incident_type",
+        "severity",
+        "incident_status",
+        "resolved_at",
+        "incident_date_key"
+      ],
+      "sha256": "7b4c86001c8a955e451113a45c97cbb6f52677d5d8288043b41f80da7a481dc9"
+    },
+    {
+      "table": "fact_risk_current",
+      "rows": 732,
+      "columns": [
+        "prediction_id",
+        "shipment_id",
+        "order_id",
+        "client_id",
+        "carrier_id",
+        "dispatch_date_key",
+        "destination_city",
+        "model_version",
+        "feature_version",
+        "feature_as_of",
+        "scored_at",
+        "late_probability",
+        "decision_threshold",
+        "is_high_risk"
+      ],
+      "sha256": "bcad3ec3ae721e922141d8b01ecdde1a4a4612220d3ec0ad80d282cb5b5a73f7"
+    },
+    {
+      "table": "audit_attempts",
+      "rows": 230,
+      "columns": [
+        "event_id",
+        "run_id",
+        "batch_id",
+        "layer",
+        "entity",
+        "status",
+        "started_at",
+        "finished_at",
+        "rows_received",
+        "rows_rejected",
+        "rows_deduplicated",
+        "rows_inserted",
+        "rows_updated",
+        "rows_metadata_updated",
+        "rows_unchanged",
+        "rows_stale",
+        "rows_written",
+        "rows_target_total",
+        "delta_version",
+        "error_code"
+      ],
+      "sha256": "19a8b327f7ed732c27bee26ff91e66eacfac726c92ed7581a9837b63d2e77372"
+    },
+    {
+      "table": "control_latest",
+      "rows": 20,
+      "columns": [
+        "layer",
+        "entity",
+        "status",
+        "batch_id",
+        "run_id",
+        "started_at",
+        "finished_at",
+        "rows_received",
+        "rows_rejected",
+        "rows_inserted",
+        "rows_updated",
+        "rows_metadata_updated",
+        "rows_written",
+        "rows_target_total"
+      ],
+      "sha256": "a0be4307590e2e165752c4d8151133a0ee8da4014ab47080f8a1bf4772dc90a0"
+    },
+    {
+      "table": "data_health",
+      "rows": 20,
+      "columns": [
+        "layer",
+        "entity",
+        "health_status",
+        "evaluated_at",
+        "rows_received",
+        "rows_rejected",
+        "rows_target_total"
+      ],
+      "sha256": "acf1b6950d0b0bc12c11815c4dd2161790e1b81981c9f6202528327e191b2e95"
+    }
+  ],
+  "kpi": {
+    "clients": 1050,
+    "orders": 10999,
+    "orders_silver": 11000,
+    "order_lines": 27572,
+    "shipments": 13215,
+    "delivered": 12483,
+    "on_time": 8385,
+    "late": 4098,
+    "pending": 732,
+    "on_time_pct": 67.17135304013459,
+    "order_amount_eur": "27759319.70",
+    "incidents": 1939,
+    "risk_rows": 732,
+    "risk_alerts": 482,
+    "risk_threshold": 0.23999999999999994,
+    "model_version": "delay_94893ab0def8bf58",
+    "source_cut_madrid": "2026-10-21T00:00:00"
+  }
+}

@@ -1,0 +1,18 @@
+# Local checks only: this file does not deploy Fabric resources.
+trigger:
+  - main
+pool:
+  vmImage: ubuntu-latest
+steps:
+  - task: UsePythonVersion@0
+    inputs:
+      versionSpec: '3.12'
+  - script: python scripts/validate_raw.py
+    displayName: Verify CSV contracts
+  - script: python -m unittest discover -s tests -p test_pipeline.py -v
+    displayName: Verify core behavior
+
+  - script: python scripts/validate_multiformat_data.py --include-scenarios
+    displayName: Verify JSON and JSONL contracts
+  - script: python -m unittest discover -s tests -p test_multiformat.py -v
+    displayName: Verify mixed-format parity

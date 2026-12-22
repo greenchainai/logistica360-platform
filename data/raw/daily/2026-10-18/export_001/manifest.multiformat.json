@@ -1,0 +1,86 @@
+{
+  "schema_version": "multiformat.v1",
+  "mode": "delta_upsert",
+  "timezone": "Europe/Madrid",
+  "export_completed_at": "2026-10-18T00:00:00",
+  "files": [
+    {
+      "entity": "clients",
+      "format": "csv_v1",
+      "file": "clients.csv",
+      "rows": 6,
+      "parts": [
+        {
+          "file": "clients.csv",
+          "rows": 6,
+          "sha256": "4a32b0ff85757ec16678958ac148963a1d7a5231b089fecb23b32fd76cd447e0"
+        }
+      ]
+    },
+    {
+      "entity": "orders",
+      "format": "csv_v1",
+      "file": "orders.csv",
+      "rows": 202,
+      "parts": [
+        {
+          "file": "orders.csv",
+          "rows": 202,
+          "sha256": "d5140476295a298408fd9be1822848e45ef01728a3e4a106d61aea976a7767d8"
+        }
+      ]
+    },
+    {
+      "entity": "order_lines",
+      "format": "csv_v1",
+      "file": "order_lines.csv",
+      "rows": 235,
+      "parts": [
+        {
+          "file": "order_lines.csv",
+          "rows": 235,
+          "sha256": "d19040bf2d19921993288603ffc2361f9bc71bcf9365871fc3cf989e47ebebff"
+        }
+      ]
+    },
+    {
+      "entity": "carriers",
+      "format": "csv_v1",
+      "file": "carriers.csv",
+      "rows": 0,
+      "parts": [
+        {
+          "file": "carriers.csv",
+          "rows": 0,
+          "sha256": "9bb858ef9a2082537330689e0dc1848299e43d2cf8744bdda4ca3cfae1b67532"
+        }
+      ]
+    },
+    {
+      "entity": "shipments",
+      "format": "json_api_v1",
+      "file": "shipments.page_001.json",
+      "rows": 232,
+      "parts": [
+        {
+          "file": "shipments.page_001.json",
+          "rows": 232,
+          "sha256": "d8840038de0dd300c471b6d17b00efe11551673e4a5bed9150aad663d77a9b75"
+        }
+      ]
+    },
+    {
+      "entity": "incidents",
+      "format": "jsonl_v1",
+      "file": "incidents.events.jsonl",
+      "rows": 0,
+      "parts": [
+        {
+          "file": "incidents.events.jsonl",
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ]
+}

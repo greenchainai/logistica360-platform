@@ -1,0 +1,19 @@
+{
+  "clients": 1050,
+  "orders": 10999,
+  "orders_silver": 11000,
+  "order_lines": 27572,
+  "shipments": 13215,
+  "delivered": 12483,
+  "on_time": 8385,
+  "late": 4098,
+  "pending": 732,
+  "on_time_pct": 67.17135304013459,
+  "order_amount_eur": "27759319.70",
+  "incidents": 1939,
+  "risk_rows": 732,
+  "risk_alerts": 482,
+  "risk_threshold": 0.23999999999999994,
+  "model_version": "delay_94893ab0def8bf58",
+  "source_cut_madrid": "2026-10-21T00:00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "shipment.api.v1",
+  "entity": "shipments",
+  "pagination": {
+    "page": 2,
+    "total_pages": 3,
+    "total_records": 3,
+    "next_file": "shipments.page_003.json"
+  },
+  "data": [
+    {
+      "shipment_id": "SHP-0000003",
+      "order_id": "ORD-0000003",
+      "carrier_id": "CAR-025",
+      "route": {
+        "origin": {
+          "city": "Madrid",
+          "province": "Madrid"
+        },
+        "destination": {
+          "city": "Sevilla",
+          "province": "Sevilla"
+        },
+        "distance_km": 68
+      },
+      "schedule": {
+        "dispatch_at": "2026-05-11T07:32:32",
+        "planned_delivery_at": "2026-05-15T07:32:32",
+        "actual_delivery_at": "2026-05-15T15:32:32"
+      },
+      "shipment_status": "DELIVERED",
+      "cargo": {
+        "weight_kg": "176.3"
+      },
+      "charges": {
+        "shipping_cost": "30.86"
+      },
+      "created_at": "2026-05-10T07:32:32",
+      "updated_at": "2026-05-15T15:32:32"
+    }
+  ]
+}

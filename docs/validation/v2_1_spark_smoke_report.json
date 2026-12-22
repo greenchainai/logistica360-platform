@@ -1,0 +1,38 @@
+{
+  "backend": "Local Spark 4.0.1 + Delta 4.0.0; NOT Microsoft Fabric",
+  "source_formats": [
+    "CSV",
+    "JSON",
+    "JSONL"
+  ],
+  "fixture_rows": {
+    "orders": 2,
+    "clients": 2,
+    "carriers": 3,
+    "order_lines": 8,
+    "shipments": 3,
+    "incidents": 1
+  },
+  "silver_counts": {
+    "clients": 2,
+    "carriers": 3,
+    "orders": 2,
+    "order_lines": 8,
+    "shipments": 3,
+    "incidents": 1
+  },
+  "incremental_parent_change_equals_full": true,
+  "pre_silver_plan_reused_after_commit": true,
+  "gold_tables": [
+    "dim_client",
+    "dim_carrier",
+    "dim_product",
+    "dim_date",
+    "fact_order_line",
+    "fact_shipment",
+    "fact_incident"
+  ],
+  "max_driver_rows_control_limit": 1,
+  "seconds": 398.95115877,
+  "status": "PASS"
+}

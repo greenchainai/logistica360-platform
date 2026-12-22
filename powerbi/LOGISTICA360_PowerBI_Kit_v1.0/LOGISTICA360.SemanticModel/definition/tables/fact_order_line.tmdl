@@ -1,0 +1,124 @@
+table fact_order_line
+	lineageTag: 4a97b7d3-6836-5103-9137-3eeed6a133d9
+
+	column order_id
+		dataType: string
+		lineageTag: 7f22be46-bbc3-5986-8d62-caef6530a703
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column line_number
+		dataType: int64
+		lineageTag: ad0e9382-0728-51aa-828b-8e7ca56b8904
+		summarizeBy: none
+		sourceColumn: line_number
+
+	column client_id
+		dataType: string
+		lineageTag: 50e81ee9-5097-5987-813f-2560e6dc9e6c
+		summarizeBy: none
+		sourceColumn: client_id
+
+	column product_code
+		dataType: string
+		lineageTag: 430681fc-ed20-53ec-ac15-068cfef27b1d
+		summarizeBy: none
+		sourceColumn: product_code
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 9f0afe18-ce8f-52d7-953b-3dd5b02276d9
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column requested_delivery_date
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 15677086-f6e5-5b94-9225-f10b73dbe625
+		summarizeBy: none
+		sourceColumn: requested_delivery_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column order_status
+		dataType: string
+		lineageTag: d21d891f-b427-5711-abdd-41c94f6de284
+		summarizeBy: none
+		sourceColumn: order_status
+
+	column currency
+		dataType: string
+		lineageTag: f8eda971-b2cf-54d5-b200-9f75614939a9
+		summarizeBy: none
+		sourceColumn: currency
+
+	column quantity
+		dataType: int64
+		lineageTag: 662f69c2-89e1-56d4-a8d4-792d2cbc0c5c
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column unit_price
+		dataType: decimal
+		formatString: #,0.00 €;-#,0.00 €;0.00 €
+		lineageTag: dd43c325-a7d7-5008-b9e5-cdf6143f775b
+		summarizeBy: none
+		sourceColumn: unit_price
+
+	column discount_pct
+		dataType: double
+		lineageTag: 3cb6c724-c485-5dea-b3a3-acea9fcb77bc
+		summarizeBy: none
+		sourceColumn: discount_pct
+
+	column line_amount
+		dataType: decimal
+		formatString: #,0.00 €;-#,0.00 €;0.00 €
+		lineageTag: a2246f26-be0e-5ea2-8973-1a0d411057de
+		summarizeBy: none
+		sourceColumn: line_amount
+
+	column total_weight_kg
+		dataType: double
+		lineageTag: aff52101-1746-56f9-b624-51a58c1e9b60
+		summarizeBy: none
+		sourceColumn: total_weight_kg
+
+	column order_date_key
+		dataType: int64
+		isHidden
+		lineageTag: ea0d5ea5-5093-573b-88e8-8dd09288c7f7
+		summarizeBy: none
+		sourceColumn: order_date_key
+
+	column requested_delivery_date_key
+		dataType: int64
+		isHidden
+		lineageTag: f5958e33-cdfb-5a81-8c34-5ac5dc9c2d07
+		summarizeBy: none
+		sourceColumn: requested_delivery_date_key
+
+	partition fact_order_line = m
+		mode: import
+		source =
+				fxReadCsv("fact_order_line.csv", {
+				 {"order_id", type text},
+				 {"line_number", Int64.Type},
+				 {"client_id", type text},
+				 {"product_code", type text},
+				 {"order_date", type date},
+				 {"requested_delivery_date", type date},
+				 {"order_status", type text},
+				 {"currency", type text},
+				 {"quantity", Int64.Type},
+				 {"unit_price", Currency.Type},
+				 {"discount_pct", type number},
+				 {"line_amount", Currency.Type},
+				 {"total_weight_kg", type number},
+				 {"order_date_key", Int64.Type},
+				 {"requested_delivery_date_key", Int64.Type}
+				})
+

@@ -1,0 +1,111 @@
+table control_latest
+	lineageTag: aaffcd5f-a9ef-5e16-8231-2a2e6fad03c3
+
+	column layer
+		dataType: string
+		lineageTag: 4518dc83-4e05-516a-a8a5-f0a910370e01
+		summarizeBy: none
+		sourceColumn: layer
+
+	column entity
+		dataType: string
+		lineageTag: bfc3fcf6-472f-5cd2-95e7-577a8de9298c
+		summarizeBy: none
+		sourceColumn: entity
+
+	column status
+		dataType: string
+		lineageTag: 56da7cbb-fc0e-5912-80d6-b13619924246
+		summarizeBy: none
+		sourceColumn: status
+
+	column batch_id
+		dataType: string
+		isHidden
+		lineageTag: 2798f017-c19a-5ac9-ad19-0c12f51b43ba
+		summarizeBy: none
+		sourceColumn: batch_id
+
+	column run_id
+		dataType: string
+		isHidden
+		lineageTag: 5db8f68f-1d55-50b9-bc6f-99fe3edec511
+		summarizeBy: none
+		sourceColumn: run_id
+
+	column started_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: f52f4d1e-c1a4-5b24-859a-6b82b681239a
+		summarizeBy: none
+		sourceColumn: started_at
+
+	column finished_at
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: fe49071c-52f3-5d66-9fa3-514f7e24f6fc
+		summarizeBy: none
+		sourceColumn: finished_at
+
+	column rows_received
+		dataType: int64
+		lineageTag: 67f061cb-a606-5cf1-a27b-c660202ed2ab
+		summarizeBy: none
+		sourceColumn: rows_received
+
+	column rows_rejected
+		dataType: int64
+		lineageTag: 847e37da-e2b4-5b00-92ae-5404185a5159
+		summarizeBy: none
+		sourceColumn: rows_rejected
+
+	column rows_inserted
+		dataType: int64
+		lineageTag: 34a7f65c-b21f-5f8c-a165-17977ee13dfb
+		summarizeBy: none
+		sourceColumn: rows_inserted
+
+	column rows_updated
+		dataType: int64
+		lineageTag: 0a061dbe-2c64-5424-bb5d-959652e7db59
+		summarizeBy: none
+		sourceColumn: rows_updated
+
+	column rows_metadata_updated
+		dataType: int64
+		lineageTag: fd1ae81f-cd5e-596c-ab90-004c2df21ae9
+		summarizeBy: none
+		sourceColumn: rows_metadata_updated
+
+	column rows_written
+		dataType: int64
+		lineageTag: ae66b574-76b9-5266-b763-5fe484d0e640
+		summarizeBy: none
+		sourceColumn: rows_written
+
+	column rows_target_total
+		dataType: int64
+		lineageTag: 6a0b216d-1f07-5115-b3ac-cc76b680acf1
+		summarizeBy: none
+		sourceColumn: rows_target_total
+
+	partition control_latest = m
+		mode: import
+		source =
+				let Source = fxReadCsv("control_latest.csv", {
+				 {"layer", type text},
+				 {"entity", type text},
+				 {"status", type text},
+				 {"batch_id", type text},
+				 {"run_id", type text},
+				 {"started_at", type datetimezone},
+				 {"finished_at", type datetimezone},
+				 {"rows_received", Int64.Type},
+				 {"rows_rejected", Int64.Type},
+				 {"rows_inserted", Int64.Type},
+				 {"rows_updated", Int64.Type},
+				 {"rows_metadata_updated", Int64.Type},
+				 {"rows_written", Int64.Type},
+				 {"rows_target_total", Int64.Type}
+				}) in Table.TransformColumns(Source, {{"started_at", DateTimeZone.RemoveZone, type datetime}, {"finished_at", DateTimeZone.RemoveZone, type datetime}})
+

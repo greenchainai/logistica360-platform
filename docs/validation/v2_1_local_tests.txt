@@ -1,0 +1,48 @@
+test_delta_version_metadata_and_conflict (test_fabric.SparkTests.test_delta_version_metadata_and_conflict) ... skipped 'Opt-in local Spark/Delta integration'
+test_incremental_plan_and_gold_dependency_scopes (test_fabric.SparkTests.test_incremental_plan_and_gold_dependency_scopes) ... skipped 'Opt-in local Spark/Delta integration'
+test_native_type_conversion (test_fabric.SparkTests.test_native_type_conversion) ... skipped 'Opt-in local Spark/Delta integration'
+test_secondary_limit_with_retry_after (test_github.GitHubTests.test_secondary_limit_with_retry_after) ... ok
+test_server_wait_above_budget_stops (test_github.GitHubTests.test_server_wait_above_budget_stops) ... ok
+test_transient_retry (test_github.GitHubTests.test_transient_retry) ... ok
+test_unauthorized_not_retried_or_leaked (test_github.GitHubTests.test_unauthorized_not_retried_or_leaked) ... ok
+test_architecture_and_saved_model (test_ml.MLTests.test_architecture_and_saved_model) ... ok
+test_changed_dataset_blocked (test_ml.MLTests.test_changed_dataset_blocked) ... ok
+test_corrupted_weights_block_scoring (test_ml.MLTests.test_corrupted_weights_block_scoring) ... ok
+test_empty_eligible_population (test_ml.MLTests.test_empty_eligible_population) ... ok
+test_inference_and_replay (test_ml.MLTests.test_inference_and_replay) ... ok
+test_missing_approval_blocks_scoring (test_ml.MLTests.test_missing_approval_blocks_scoring) ... ok
+test_all_json_and_jsonl_rows_equal_csv (test_multiformat.FormatContractTests.test_all_json_and_jsonl_rows_equal_csv) ... ok
+test_duplicate_keys_and_invalid_constants_rejected (test_multiformat.FormatContractTests.test_duplicate_keys_and_invalid_constants_rejected) ... ok
+test_missing_page_and_traversal_rejected (test_multiformat.FormatContractTests.test_missing_page_and_traversal_rejected) ... ok
+test_unknown_api_version_rejected (test_multiformat.FormatContractTests.test_unknown_api_version_rejected) ... ok
+test_audit_accounting_and_expected_reject (test_multiformat.MixedPipelineTests.test_audit_accounting_and_expected_reject) ... ok
+test_corrupt_json_cannot_confirm_bronze (test_multiformat.MixedPipelineTests.test_corrupt_json_cannot_confirm_bronze) ... ok
+test_landing_and_registry_preserve_each_page (test_multiformat.MixedPipelineTests.test_landing_and_registry_preserve_each_page) ... ok
+test_replay_zero_business_writes (test_multiformat.MixedPipelineTests.test_replay_zero_business_writes) ... ok
+test_silver_and_gold_exact_content_parity (test_multiformat.MixedPipelineTests.test_silver_and_gold_exact_content_parity) ... ok
+test_empty_jsonl_and_nullable_shipments (test_multiformat_spark.FormatSparkTests.test_empty_jsonl_and_nullable_shipments) ... skipped 'Opt-in local Spark'
+test_full_json_jsonl_projection_equals_csv (test_multiformat_spark.FormatSparkTests.test_full_json_jsonl_projection_equals_csv) ... skipped 'Opt-in local Spark'
+test_conflict_does_not_partially_write (test_pipeline.MergeTests.test_conflict_does_not_partially_write) ... ok
+test_duplicate_keys (test_pipeline.MergeTests.test_duplicate_keys) ... ok
+test_empty_source_keeps_target (test_pipeline.MergeTests.test_empty_source_keeps_target) ... ok
+test_invalid_decimal_and_quantity (test_pipeline.MergeTests.test_invalid_decimal_and_quantity) ... ok
+test_metadata_then_stale (test_pipeline.MergeTests.test_metadata_then_stale) ... ok
+test_null_keys (test_pipeline.MergeTests.test_null_keys) ... ok
+test_soft_delete_and_replay (test_pipeline.MergeTests.test_soft_delete_and_replay) ... ok
+test_accounting (test_pipeline.PipelineTests.test_accounting) ... ok
+test_calendar_contiguous (test_pipeline.PipelineTests.test_calendar_contiguous) ... ok
+test_final_counts (test_pipeline.PipelineTests.test_final_counts) ... ok
+test_gold_candidate_reduction (test_pipeline.PipelineTests.test_gold_candidate_reduction) ... ok
+test_incremental_gold_matches_full_reconstruction (test_pipeline.PipelineTests.test_incremental_gold_matches_full_reconstruction) ... ok
+test_one_quality_reject (test_pipeline.PipelineTests.test_one_quality_reject) ... ok
+test_plan_survives_silver_commit (test_pipeline.PipelineTests.test_plan_survives_silver_commit) ... ok
+test_raw_integrity_and_expected_anomalies (test_pipeline.PipelineTests.test_raw_integrity_and_expected_anomalies) ... ok
+test_reconciliation (test_pipeline.PipelineTests.test_reconciliation) ... ok
+test_replay (test_pipeline.PipelineTests.test_replay) ... ok
+test_corrupt_file_leaves_no_checkpoint (test_pipeline.TransportTests.test_corrupt_file_leaves_no_checkpoint) ... ok
+test_source_path_escape (test_pipeline.TransportTests.test_source_path_escape) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 132.537s
+
+OK (skipped=5)

@@ -1,0 +1,13 @@
+{
+  "name": "LOGISTICA360",
+  "dataColors": [
+    "#007F86",
+    "#18364A",
+    "#DAA520",
+    "#B64949",
+    "#755599"
+  ],
+  "background": "#F2F5F7",
+  "foreground": "#18364A",
+  "tableAccent": "#007F86"
+}

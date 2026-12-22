@@ -1,0 +1,96 @@
+{
+  "schema_version": "multiformat.v1",
+  "mode": "initial_snapshot",
+  "timezone": "Europe/Madrid",
+  "export_completed_at": "2026-10-10T00:00:00",
+  "files": [
+    {
+      "entity": "orders",
+      "format": "csv_v1",
+      "file": "orders.csv",
+      "rows": 2,
+      "parts": [
+        {
+          "file": "orders.csv",
+          "rows": 2,
+          "sha256": "f1d30272b2d6244c698a2309e5fa88aada6e9b90fc15e5ecc5b19a00856d2880"
+        }
+      ]
+    },
+    {
+      "entity": "clients",
+      "format": "csv_v1",
+      "file": "clients.csv",
+      "rows": 2,
+      "parts": [
+        {
+          "file": "clients.csv",
+          "rows": 2,
+          "sha256": "d31253b01f9ff8f7f11f3fda16ce63d590dd4621652e261a2de564bc4a82f0d1"
+        }
+      ]
+    },
+    {
+      "entity": "carriers",
+      "format": "csv_v1",
+      "file": "carriers.csv",
+      "rows": 3,
+      "parts": [
+        {
+          "file": "carriers.csv",
+          "rows": 3,
+          "sha256": "549029b35360234643e440dbc9ceb373427f0f13911922157b7cdb0887b4eeb6"
+        }
+      ]
+    },
+    {
+      "entity": "order_lines",
+      "format": "csv_v1",
+      "file": "order_lines.csv",
+      "rows": 8,
+      "parts": [
+        {
+          "file": "order_lines.csv",
+          "rows": 8,
+          "sha256": "d79e96d2732df22972bec931925fc75c114bc5c60dbd59f0f857899c40988107"
+        }
+      ]
+    },
+    {
+      "entity": "shipments",
+      "format": "json_api_v1",
+      "file": "shipments.page_001.json",
+      "rows": 3,
+      "parts": [
+        {
+          "file": "shipments.page_001.json",
+          "rows": 1,
+          "sha256": "46e50f012e2de7ccab74059c9b72309043b7f50c89edc71a89e2b154349c412f"
+        },
+        {
+          "file": "shipments.page_002.json",
+          "rows": 1,
+          "sha256": "785ac876862f1a541f144e7ec5ef25f6429076da24b47b282481d233c1d30a4c"
+        },
+        {
+          "file": "shipments.page_003.json",
+          "rows": 1,
+          "sha256": "abef8fb865da6957b4b727f63c4ea53138ab2934f3b9274cca041e979338d50a"
+        }
+      ]
+    },
+    {
+      "entity": "incidents",
+      "format": "jsonl_v1",
+      "file": "incidents.events.jsonl",
+      "rows": 1,
+      "parts": [
+        {
+          "file": "incidents.events.jsonl",
+          "rows": 1,
+          "sha256": "32ebff64887a3b3d2caa1393c332c4fd86b2c1cf2fa3f7d5a4b2321c61395d9b"
+        }
+      ]
+    }
+  ]
+}
